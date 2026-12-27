@@ -10,8 +10,8 @@ python make_films.py training SEED NUMBER
     training films -> data/training/SEED.pkl
     SEED: hits 40000 to 40023, blocks 50000 to 50003, movable blocks 54000 to 54003, new colours 60000 to 60002,
     hits and misses closer to the contact 42000 to 42023, the same with three camera heights 43000 to 43023,
-    three camera heights alone 44000 to 44023; for probe.py, head-on hits 10000 to 10002 and off-centre hits 30000 to
-    30002
+    three camera heights alone 44000 to 44023, the hits of 40000 to 40023 with balls of random colours 62000 to 62023;
+    for probe.py, head-on hits 10000 to 10002 and off-centre hits 30000 to 30002
 python make_films.py decoder SEED NUMBER
     balls that move at random, for the decoder -> data/decoder/SEED.pkl
 python make_films.py decoder SEED NUMBER whole
@@ -122,7 +122,9 @@ def draw_training(seed, i):
         return draw_training_block(seed, i)
     if seed < 60000:
         return draw_training_block(seed - 4000, i, movable=True)  # in the same way, from 50000 to 50003
-    return draw_training_colours(seed, i)
+    if seed < 62000:
+        return draw_training_colours(seed, i)
+    return draw_training_colours(seed - 22000, i)  # the scenes of 40000 to 40023: only the two colours change
 
 
 def training(seed, n):
