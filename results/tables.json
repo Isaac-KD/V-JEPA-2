@@ -1,0 +1,2785 @@
+{
+ "in_place": {
+  "head_on": {
+   "truth": [
+    95.5,
+    93.0,
+    97.5
+   ],
+   "published": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    64.25,
+    58.5,
+    70.0
+   ],
+   "ball_hits_2": [
+    61.0,
+    54.75,
+    67.0
+   ],
+   "from_scratch": [
+    0.75,
+    0.0,
+    1.75
+   ],
+   "paper_loss": [
+    46.25,
+    40.5,
+    52.25
+   ],
+   "half_the_films": [
+    47.75,
+    41.75,
+    53.75
+   ],
+   "narrow_gap": [
+    60.75,
+    54.75,
+    66.5
+   ],
+   "three_heights": [
+    47.5,
+    41.25,
+    53.75
+   ],
+   "close_calls": [
+    26.75,
+    21.0,
+    32.5
+   ],
+   "hits_and_cameras": [
+    62.5,
+    56.5,
+    68.25
+   ],
+   "hits_and_cameras_2": [
+    61.75,
+    55.75,
+    67.5
+   ],
+   "hits_longer": [
+    66.25,
+    60.5,
+    72.0
+   ],
+   "hits_again": [
+    56.5,
+    50.5,
+    62.5
+   ],
+   "hits_and_blocks": [
+    55.5,
+    49.5,
+    61.5
+   ],
+   "hits_and_blocks_2": [
+    55.25,
+    49.0,
+    61.25
+   ],
+   "movable_blocks": [
+    53.75,
+    47.5,
+    59.75
+   ],
+   "movable_blocks_2": [
+    56.5,
+    50.5,
+    62.5
+   ]
+  },
+  "head_on, no contact": {
+   "truth": [
+    93.25,
+    90.25,
+    96.0
+   ],
+   "published": [
+    4.75,
+    2.5,
+    7.5
+   ],
+   "no_hits": [
+    68.0,
+    62.5,
+    73.5
+   ],
+   "ball_hits": [
+    62.0,
+    56.5,
+    67.25
+   ],
+   "ball_hits_2": [
+    62.25,
+    56.5,
+    67.5
+   ],
+   "from_scratch": [
+    2.75,
+    1.25,
+    4.5
+   ],
+   "paper_loss": [
+    57.25,
+    51.25,
+    63.25
+   ],
+   "half_the_films": [
+    50.25,
+    44.49,
+    56.0
+   ],
+   "narrow_gap": [
+    64.75,
+    59.0,
+    70.5
+   ],
+   "three_heights": [
+    52.75,
+    46.75,
+    58.5
+   ],
+   "close_calls": [
+    40.75,
+    34.75,
+    46.75
+   ],
+   "hits_and_cameras": [
+    63.0,
+    57.0,
+    68.75
+   ],
+   "hits_and_cameras_2": [
+    61.0,
+    55.0,
+    66.75
+   ],
+   "hits_longer": [
+    65.0,
+    59.25,
+    70.75
+   ],
+   "hits_again": [
+    62.75,
+    57.25,
+    68.25
+   ],
+   "hits_and_blocks": [
+    66.5,
+    60.75,
+    72.0
+   ],
+   "hits_and_blocks_2": [
+    63.75,
+    58.0,
+    69.25
+   ],
+   "movable_blocks": [
+    68.0,
+    62.25,
+    73.5
+   ],
+   "movable_blocks_2": [
+    68.5,
+    63.0,
+    74.0
+   ]
+  },
+  "head_on, half the error": {
+   "truth": [
+    78.5,
+    73.75,
+    83.0
+   ],
+   "published": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    15.0,
+    10.75,
+    19.25
+   ],
+   "ball_hits_2": [
+    12.25,
+    8.75,
+    16.25
+   ],
+   "from_scratch": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "paper_loss": [
+    7.25,
+    4.75,
+    10.0
+   ],
+   "half_the_films": [
+    7.25,
+    4.5,
+    10.5
+   ],
+   "narrow_gap": [
+    12.75,
+    9.0,
+    16.75
+   ],
+   "three_heights": [
+    10.0,
+    6.5,
+    13.75
+   ],
+   "close_calls": [
+    3.5,
+    1.75,
+    5.75
+   ],
+   "hits_and_cameras": [
+    15.0,
+    11.0,
+    19.25
+   ],
+   "hits_and_cameras_2": [
+    21.25,
+    16.5,
+    26.25
+   ],
+   "hits_longer": [
+    20.25,
+    15.75,
+    25.0
+   ],
+   "hits_again": [
+    15.25,
+    11.5,
+    19.5
+   ],
+   "hits_and_blocks": [
+    11.75,
+    8.25,
+    15.5
+   ],
+   "hits_and_blocks_2": [
+    10.5,
+    7.25,
+    14.0
+   ],
+   "movable_blocks": [
+    7.75,
+    4.75,
+    11.25
+   ],
+   "movable_blocks_2": [
+    7.75,
+    4.75,
+    11.0
+   ]
+  },
+  "head_on, by speed": {
+   "truth": [
+    91.79,
+    96.27,
+    98.48
+   ],
+   "published": [
+    0.75,
+    0.0,
+    0.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    88.81,
+    65.67,
+    37.88
+   ],
+   "ball_hits_2": [
+    88.06,
+    59.7,
+    34.85
+   ],
+   "from_scratch": [
+    2.24,
+    0.0,
+    0.0
+   ],
+   "paper_loss": [
+    73.88,
+    47.01,
+    17.42
+   ],
+   "half_the_films": [
+    75.37,
+    48.51,
+    18.94
+   ],
+   "narrow_gap": [
+    85.07,
+    61.94,
+    34.85
+   ],
+   "three_heights": [
+    85.07,
+    40.3,
+    16.67
+   ],
+   "close_calls": [
+    62.69,
+    14.18,
+    3.03
+   ],
+   "hits_and_cameras": [
+    87.31,
+    67.16,
+    32.58
+   ],
+   "hits_and_cameras_2": [
+    84.33,
+    68.66,
+    31.82
+   ],
+   "hits_longer": [
+    82.84,
+    70.15,
+    45.45
+   ],
+   "hits_again": [
+    85.07,
+    56.72,
+    27.27
+   ],
+   "hits_and_blocks": [
+    80.6,
+    58.96,
+    26.52
+   ],
+   "hits_and_blocks_2": [
+    83.58,
+    57.46,
+    24.24
+   ],
+   "movable_blocks": [
+    81.34,
+    50.75,
+    28.79
+   ],
+   "movable_blocks_2": [
+    83.58,
+    56.72,
+    28.79
+   ]
+  },
+  "angle_9_27": {
+   "truth": [
+    97.33,
+    95.33,
+    99.0
+   ],
+   "published": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    48.67,
+    41.67,
+    55.67
+   ],
+   "ball_hits_2": [
+    47.0,
+    40.33,
+    53.67
+   ],
+   "from_scratch": [
+    0.33,
+    0.0,
+    1.0
+   ],
+   "paper_loss": [
+    34.67,
+    28.33,
+    41.33
+   ],
+   "half_the_films": [
+    34.67,
+    28.0,
+    41.33
+   ],
+   "narrow_gap": [
+    41.0,
+    34.0,
+    48.0
+   ],
+   "three_heights": [
+    35.67,
+    29.0,
+    42.67
+   ],
+   "close_calls": [
+    20.0,
+    14.33,
+    26.0
+   ],
+   "hits_and_cameras": [
+    52.0,
+    45.33,
+    59.0
+   ],
+   "hits_and_cameras_2": [
+    51.0,
+    44.33,
+    57.67
+   ],
+   "hits_longer": [
+    54.33,
+    47.33,
+    61.33
+   ],
+   "hits_again": [
+    45.33,
+    38.33,
+    52.33
+   ],
+   "hits_and_blocks": [
+    43.33,
+    36.33,
+    50.34
+   ]
+  },
+  "angle_20_27": {
+   "truth": [
+    98.04,
+    95.1,
+    100.0
+   ],
+   "published": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    33.33,
+    22.55,
+    45.1
+   ],
+   "ball_hits_2": [
+    35.29,
+    24.51,
+    46.08
+   ],
+   "from_scratch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "paper_loss": [
+    29.41,
+    19.61,
+    40.2
+   ],
+   "half_the_films": [
+    27.45,
+    17.65,
+    38.24
+   ],
+   "narrow_gap": [
+    39.22,
+    27.45,
+    50.98
+   ],
+   "three_heights": [
+    24.51,
+    14.71,
+    35.29
+   ],
+   "close_calls": [
+    12.75,
+    5.88,
+    20.59
+   ],
+   "hits_and_cameras": [
+    47.06,
+    35.29,
+    58.82
+   ],
+   "hits_and_cameras_2": [
+    46.08,
+    35.29,
+    56.86
+   ],
+   "hits_longer": [
+    39.22,
+    27.45,
+    50.98
+   ],
+   "hits_again": [
+    33.33,
+    22.55,
+    45.1
+   ],
+   "hits_and_blocks": [
+    43.14,
+    31.37,
+    54.9
+   ]
+  },
+  "angle_30_40": {
+   "truth": [
+    98.0,
+    96.33,
+    99.33
+   ],
+   "published": [
+    1.0,
+    0.0,
+    2.67
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    22.67,
+    16.67,
+    29.0
+   ],
+   "ball_hits_2": [
+    25.0,
+    18.67,
+    31.67
+   ],
+   "from_scratch": [
+    0.33,
+    0.0,
+    1.0
+   ],
+   "paper_loss": [
+    18.0,
+    12.67,
+    24.0
+   ],
+   "half_the_films": [
+    16.67,
+    11.33,
+    22.33
+   ],
+   "narrow_gap": [
+    40.33,
+    33.67,
+    47.0
+   ],
+   "three_heights": [
+    18.33,
+    12.67,
+    24.33
+   ],
+   "close_calls": [
+    18.0,
+    12.67,
+    23.67
+   ],
+   "hits_and_cameras": [
+    33.0,
+    26.67,
+    39.67
+   ],
+   "hits_and_cameras_2": [
+    33.33,
+    27.0,
+    40.0
+   ],
+   "hits_longer": [
+    25.67,
+    19.0,
+    32.33
+   ],
+   "hits_again": [
+    21.0,
+    15.0,
+    27.33
+   ],
+   "hits_and_blocks": [
+    16.67,
+    11.33,
+    22.0
+   ]
+  },
+  "bigger_balls": {
+   "truth": [
+    99.0,
+    97.5,
+    100.0
+   ],
+   "published": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    54.5,
+    46.0,
+    63.0
+   ],
+   "ball_hits_2": [
+    49.0,
+    40.5,
+    57.5
+   ],
+   "from_scratch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "paper_loss": [
+    45.5,
+    36.5,
+    54.0
+   ],
+   "narrow_gap": [
+    57.5,
+    49.0,
+    66.0
+   ],
+   "three_heights": [
+    37.0,
+    28.0,
+    46.0
+   ],
+   "close_calls": [
+    18.0,
+    11.5,
+    25.0
+   ],
+   "hits_and_cameras": [
+    63.0,
+    54.5,
+    71.5
+   ],
+   "hits_and_cameras_2": [
+    60.0,
+    51.5,
+    68.5
+   ],
+   "hits_longer": [
+    59.0,
+    50.5,
+    67.5
+   ],
+   "hits_again": [
+    49.5,
+    40.5,
+    58.5
+   ],
+   "hits_and_blocks": [
+    51.0,
+    42.5,
+    59.5
+   ]
+  },
+  "camera_above": {
+   "truth": [
+    95.0,
+    92.0,
+    97.5
+   ],
+   "published": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    54.5,
+    46.0,
+    63.0
+   ],
+   "ball_hits_2": [
+    57.5,
+    49.49,
+    65.5
+   ],
+   "from_scratch": [
+    1.0,
+    0.0,
+    2.5
+   ],
+   "paper_loss": [
+    40.5,
+    32.5,
+    48.5
+   ],
+   "narrow_gap": [
+    53.0,
+    44.5,
+    61.5
+   ],
+   "three_heights": [
+    39.5,
+    31.0,
+    48.0
+   ],
+   "close_calls": [
+    20.0,
+    13.0,
+    27.5
+   ],
+   "hits_and_cameras": [
+    57.0,
+    48.0,
+    65.5
+   ],
+   "hits_and_cameras_2": [
+    61.0,
+    52.5,
+    69.5
+   ],
+   "hits_longer": [
+    62.5,
+    54.0,
+    70.5
+   ],
+   "hits_again": [
+    56.5,
+    48.0,
+    65.0
+   ],
+   "hits_and_blocks": [
+    51.0,
+    42.5,
+    60.0
+   ]
+  },
+  "cube": {
+   "truth": [
+    92.0,
+    88.5,
+    95.5
+   ],
+   "published": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    39.5,
+    32.0,
+    47.0
+   ],
+   "ball_hits_2": [
+    34.0,
+    26.5,
+    41.5
+   ],
+   "from_scratch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "paper_loss": [
+    23.0,
+    16.5,
+    29.5
+   ],
+   "narrow_gap": [
+    31.5,
+    24.0,
+    39.0
+   ],
+   "three_heights": [
+    27.0,
+    20.0,
+    34.5
+   ],
+   "close_calls": [
+    15.5,
+    9.5,
+    22.0
+   ],
+   "hits_and_cameras": [
+    39.5,
+    32.0,
+    47.0
+   ],
+   "hits_and_cameras_2": [
+    41.5,
+    34.0,
+    49.0
+   ],
+   "hits_longer": [
+    45.5,
+    38.0,
+    53.0
+   ],
+   "hits_again": [
+    37.5,
+    29.5,
+    45.5
+   ],
+   "hits_and_blocks": [
+    22.5,
+    17.5,
+    28.0
+   ],
+   "hits_and_blocks_2": [
+    17.0,
+    12.0,
+    22.5
+   ],
+   "movable_blocks": [
+    21.0,
+    15.0,
+    27.5
+   ],
+   "movable_blocks_2": [
+    23.5,
+    17.0,
+    30.5
+   ]
+  },
+  "blue_ball": {
+   "truth": [
+    83.0,
+    77.0,
+    88.5
+   ],
+   "published": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits_2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "from_scratch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "paper_loss": [
+    1.5,
+    0.0,
+    3.5
+   ],
+   "narrow_gap": [
+    0.5,
+    0.0,
+    1.5
+   ],
+   "three_heights": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "close_calls": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_and_cameras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_and_cameras_2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_longer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_again": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_and_blocks": [
+    12.5,
+    7.5,
+    18.0
+   ]
+  },
+  "block": {
+   "truth": [
+    92.5,
+    88.0,
+    96.5
+   ],
+   "published": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "no_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ball_hits_2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "from_scratch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "paper_loss": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "half_the_films": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "narrow_gap": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "three_heights": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "close_calls": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_and_cameras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_and_cameras_2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_longer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_again": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hits_and_blocks": [
+    17.5,
+    11.0,
+    24.5
+   ],
+   "hits_and_blocks_2": [
+    15.5,
+    9.5,
+    22.5
+   ],
+   "movable_blocks": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "movable_blocks_2": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "movable_block": {
+   "truth": [
+    87.0,
+    81.5,
+    92.0
+   ],
+   "ball_hits": [
+    26.5,
+    19.0,
+    34.5
+   ],
+   "hits_and_blocks": [
+    0.5,
+    0.0,
+    1.5
+   ],
+   "hits_and_blocks_2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "movable_blocks": [
+    49.5,
+    40.5,
+    58.5
+   ],
+   "movable_blocks_2": [
+    52.0,
+    43.0,
+    61.5
+   ]
+  }
+ },
+ "one_ball": {
+  "head_on, struck ball": {
+   "ball_hits": [
+    66.75,
+    61.0,
+    72.25
+   ],
+   "ball_hits_2": [
+    63.5,
+    57.5,
+    69.5
+   ]
+  },
+  "angle_30_40, struck ball": {
+   "ball_hits": [
+    36.33,
+    29.33,
+    43.33
+   ],
+   "ball_hits_2": [
+    38.33,
+    31.33,
+    45.33
+   ]
+  },
+  "camera_above, struck ball": {
+   "ball_hits": [
+    59.0,
+    50.0,
+    67.5
+   ],
+   "ball_hits_2": [
+    62.5,
+    54.0,
+    70.5
+   ]
+  },
+  "block, ball that comes back": {
+   "hits_and_blocks": [
+    21.5,
+    14.0,
+    29.01
+   ],
+   "hits_and_blocks_2": [
+    18.5,
+    11.5,
+    26.0
+   ]
+  }
+ },
+ "quarter": {
+  "published": [
+   87.69,
+   80.77,
+   93.85
+  ],
+  "no_hits": [
+   92.31,
+   86.92,
+   96.92
+  ],
+  "ball_hits": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ball_hits_2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "from_scratch": [
+   3.08,
+   0.0,
+   7.69
+  ],
+  "paper_loss": [
+   2.31,
+   0.0,
+   6.15
+  ],
+  "half_the_films": [
+   3.08,
+   0.0,
+   6.92
+  ],
+  "narrow_gap": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "three_heights": [
+   2.31,
+   0.0,
+   6.15
+  ],
+  "close_calls": [
+   1.54,
+   0.0,
+   3.85
+  ],
+  "hits_and_cameras": [
+   0.77,
+   0.0,
+   2.31
+  ],
+  "hits_and_cameras_2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hits_longer": [
+   0.77,
+   0.0,
+   2.31
+  ],
+  "hits_again": [
+   0.77,
+   0.0,
+   2.31
+  ],
+  "hits_and_blocks": [
+   1.54,
+   0.0,
+   3.85
+  ],
+  "hits_and_blocks_2": [
+   0.77,
+   0.0,
+   2.31
+  ],
+  "movable_blocks": [
+   2.31,
+   0.0,
+   5.38
+  ],
+  "movable_blocks_2": [
+   0.77,
+   0.0,
+   2.31
+  ],
+  "published, 4 images per second": [
+   70.77,
+   61.54,
+   79.23
+  ]
+ },
+ "quarter_no_contact": {
+  "published": [
+   86.92,
+   80.0,
+   93.08
+  ],
+  "no_hits": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "ball_hits": [
+   99.23,
+   97.69,
+   100.0
+  ],
+  "ball_hits_2": [
+   97.69,
+   93.85,
+   100.0
+  ],
+  "from_scratch": [
+   54.62,
+   48.46,
+   60.77
+  ],
+  "paper_loss": [
+   96.15,
+   91.54,
+   99.23
+  ],
+  "half_the_films": [
+   96.92,
+   93.08,
+   100.0
+  ],
+  "narrow_gap": [
+   98.46,
+   96.15,
+   100.0
+  ],
+  "three_heights": [
+   98.46,
+   96.15,
+   100.0
+  ],
+  "close_calls": [
+   96.92,
+   93.85,
+   99.23
+  ],
+  "hits_and_cameras": [
+   99.23,
+   97.69,
+   100.0
+  ],
+  "hits_and_cameras_2": [
+   98.46,
+   96.15,
+   100.0
+  ],
+  "hits_longer": [
+   99.23,
+   97.69,
+   100.0
+  ],
+  "hits_again": [
+   98.46,
+   96.15,
+   100.0
+  ],
+  "hits_and_blocks": [
+   97.69,
+   93.85,
+   100.0
+  ],
+  "hits_and_blocks_2": [
+   97.69,
+   94.62,
+   100.0
+  ],
+  "movable_blocks": [
+   97.69,
+   93.85,
+   100.0
+  ],
+  "movable_blocks_2": [
+   98.46,
+   96.15,
+   100.0
+  ],
+  "published, 4 images per second": [
+   46.92,
+   36.92,
+   57.69
+  ]
+ },
+ "meta_target": {
+  "truth": {
+   "head_on": [
+    97.0,
+    95.0,
+    98.75
+   ],
+   "head_on, no contact": [
+    92.5,
+    89.25,
+    95.5
+   ]
+  },
+  "published": {
+   "head_on": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "head_on, no contact": [
+    4.75,
+    2.25,
+    7.5
+   ],
+   "quarter": [
+    83.85,
+    76.15,
+    90.0
+   ],
+   "quarter, no contact": [
+    82.31,
+    73.85,
+    90.0
+   ]
+  }
+ },
+ "angle": {
+  "truth": [
+   35.0,
+   35.2
+  ],
+  "ball_hits": [
+   35.0,
+   24.7
+  ],
+  "ball_hits_2": [
+   35.0,
+   25.3
+  ]
+ },
+ "outcomes": {
+  "head_on": {
+   "published": {
+    "films": 400,
+    "rolls_through": [
+     2.0,
+     0.75,
+     3.5
+    ],
+    "counts": {
+     "rolls through": 8,
+     "inside the obstacle": 74,
+     "one stays, one goes on": 2,
+     "stays in front": 10,
+     "gone": 306
+    }
+   },
+   "no_hits": {
+    "films": 400,
+    "rolls_through": [
+     81.5,
+     76.0,
+     86.75
+    ],
+    "counts": {
+     "rolls through": 326,
+     "inside the obstacle": 32,
+     "one stays, one goes on": 2,
+     "stays in front": 1,
+     "gone": 39
+    }
+   },
+   "ball_hits": {
+    "films": 400,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 40,
+     "stays in front": 358,
+     "gone": 2
+    }
+   },
+   "ball_hits_2": {
+    "films": 400,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 47,
+     "stays in front": 353,
+     "gone": 0
+    }
+   }
+  },
+  "block": {
+   "published": {
+    "films": 200,
+    "rolls_through": [
+     7.0,
+     3.5,
+     11.0
+    ],
+    "counts": {
+     "rolls through": 14,
+     "inside the obstacle": 35,
+     "one stays, one goes on": 2,
+     "stays in front": 17,
+     "gone": 132
+    }
+   },
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     88.0,
+     82.5,
+     93.0
+    ],
+    "counts": {
+     "rolls through": 176,
+     "inside the obstacle": 11,
+     "one stays, one goes on": 2,
+     "stays in front": 0,
+     "gone": 11
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     87.5,
+     82.0,
+     92.5
+    ],
+    "counts": {
+     "rolls through": 175,
+     "inside the obstacle": 15,
+     "one stays, one goes on": 3,
+     "stays in front": 1,
+     "gone": 6
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     84.0,
+     77.5,
+     90.0
+    ],
+    "counts": {
+     "rolls through": 168,
+     "inside the obstacle": 18,
+     "one stays, one goes on": 11,
+     "stays in front": 3,
+     "gone": 0
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     87.5,
+     82.0,
+     92.5
+    ],
+    "counts": {
+     "rolls through": 175,
+     "inside the obstacle": 16,
+     "one stays, one goes on": 3,
+     "stays in front": 0,
+     "gone": 6
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 1,
+     "stays in front": 190,
+     "gone": 9
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 2,
+     "stays in front": 187,
+     "gone": 11
+    }
+   }
+  },
+  "obstacle_ball-ball_colour-alone": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     81.5,
+     74.0,
+     88.01
+    ],
+    "counts": {
+     "rolls through": 163,
+     "inside the obstacle": 13,
+     "one stays, one goes on": 0,
+     "stays in front": 2,
+     "gone": 22
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 9,
+     "one stays, one goes on": 9,
+     "stays in front": 180,
+     "gone": 2
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     0.5,
+     0.0,
+     1.5
+    ],
+    "counts": {
+     "rolls through": 1,
+     "inside the obstacle": 3,
+     "one stays, one goes on": 16,
+     "stays in front": 178,
+     "gone": 2
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     2.5,
+     0.5,
+     5.0
+    ],
+    "counts": {
+     "rolls through": 5,
+     "inside the obstacle": 13,
+     "one stays, one goes on": 51,
+     "stays in front": 124,
+     "gone": 7
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 5,
+     "one stays, one goes on": 12,
+     "stays in front": 179,
+     "gone": 4
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 6,
+     "one stays, one goes on": 30,
+     "stays in front": 152,
+     "gone": 12
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     1.0,
+     0.0,
+     2.5
+    ],
+    "counts": {
+     "rolls through": 2,
+     "inside the obstacle": 12,
+     "one stays, one goes on": 25,
+     "stays in front": 145,
+     "gone": 16
+    }
+   }
+  },
+  "obstacle_ball-new_colour-alone": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     84.0,
+     77.5,
+     90.01
+    ],
+    "counts": {
+     "rolls through": 168,
+     "inside the obstacle": 22,
+     "one stays, one goes on": 1,
+     "stays in front": 1,
+     "gone": 8
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     12.0,
+     6.5,
+     18.0
+    ],
+    "counts": {
+     "rolls through": 24,
+     "inside the obstacle": 6,
+     "one stays, one goes on": 139,
+     "stays in front": 31,
+     "gone": 0
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     7.5,
+     3.5,
+     12.5
+    ],
+    "counts": {
+     "rolls through": 15,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 139,
+     "stays in front": 44,
+     "gone": 2
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     17.5,
+     11.5,
+     24.5
+    ],
+    "counts": {
+     "rolls through": 35,
+     "inside the obstacle": 10,
+     "one stays, one goes on": 114,
+     "stays in front": 39,
+     "gone": 2
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     8.0,
+     4.0,
+     12.5
+    ],
+    "counts": {
+     "rolls through": 16,
+     "inside the obstacle": 9,
+     "one stays, one goes on": 132,
+     "stays in front": 42,
+     "gone": 1
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     4.0,
+     1.5,
+     7.0
+    ],
+    "counts": {
+     "rolls through": 8,
+     "inside the obstacle": 3,
+     "one stays, one goes on": 101,
+     "stays in front": 82,
+     "gone": 6
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     10.5,
+     6.0,
+     15.5
+    ],
+    "counts": {
+     "rolls through": 21,
+     "inside the obstacle": 7,
+     "one stays, one goes on": 88,
+     "stays in front": 79,
+     "gone": 5
+    }
+   }
+  },
+  "obstacle_cube-ball_colour-alone": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     79.0,
+     72.0,
+     86.0
+    ],
+    "counts": {
+     "rolls through": 158,
+     "inside the obstacle": 23,
+     "one stays, one goes on": 0,
+     "stays in front": 3,
+     "gone": 16
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     1.5,
+     0.0,
+     3.5
+    ],
+    "counts": {
+     "rolls through": 3,
+     "inside the obstacle": 15,
+     "one stays, one goes on": 24,
+     "stays in front": 150,
+     "gone": 8
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     2.0,
+     0.0,
+     5.0
+    ],
+    "counts": {
+     "rolls through": 4,
+     "inside the obstacle": 8,
+     "one stays, one goes on": 37,
+     "stays in front": 146,
+     "gone": 5
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     8.0,
+     4.0,
+     12.5
+    ],
+    "counts": {
+     "rolls through": 16,
+     "inside the obstacle": 20,
+     "one stays, one goes on": 82,
+     "stays in front": 79,
+     "gone": 3
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     1.0,
+     0.0,
+     2.5
+    ],
+    "counts": {
+     "rolls through": 2,
+     "inside the obstacle": 16,
+     "one stays, one goes on": 26,
+     "stays in front": 148,
+     "gone": 8
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     2.5,
+     0.5,
+     5.0
+    ],
+    "counts": {
+     "rolls through": 5,
+     "inside the obstacle": 1,
+     "one stays, one goes on": 19,
+     "stays in front": 158,
+     "gone": 17
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     1.0,
+     0.0,
+     2.5
+    ],
+    "counts": {
+     "rolls through": 2,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 21,
+     "stays in front": 164,
+     "gone": 13
+    }
+   }
+  },
+  "obstacle_cube-new_colour-alone": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     81.0,
+     74.0,
+     87.5
+    ],
+    "counts": {
+     "rolls through": 162,
+     "inside the obstacle": 20,
+     "one stays, one goes on": 1,
+     "stays in front": 1,
+     "gone": 16
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     39.0,
+     31.0,
+     47.0
+    ],
+    "counts": {
+     "rolls through": 78,
+     "inside the obstacle": 13,
+     "one stays, one goes on": 88,
+     "stays in front": 19,
+     "gone": 2
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     24.5,
+     17.0,
+     32.0
+    ],
+    "counts": {
+     "rolls through": 49,
+     "inside the obstacle": 11,
+     "one stays, one goes on": 104,
+     "stays in front": 35,
+     "gone": 1
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     29.0,
+     21.5,
+     37.0
+    ],
+    "counts": {
+     "rolls through": 58,
+     "inside the obstacle": 17,
+     "one stays, one goes on": 99,
+     "stays in front": 26,
+     "gone": 0
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     28.0,
+     21.0,
+     35.5
+    ],
+    "counts": {
+     "rolls through": 56,
+     "inside the obstacle": 15,
+     "one stays, one goes on": 94,
+     "stays in front": 33,
+     "gone": 2
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     1.5,
+     0.0,
+     3.5
+    ],
+    "counts": {
+     "rolls through": 3,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 28,
+     "stays in front": 151,
+     "gone": 18
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     1.5,
+     0.0,
+     3.5
+    ],
+    "counts": {
+     "rolls through": 3,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 13,
+     "stays in front": 177,
+     "gone": 7
+    }
+   }
+  },
+  "obstacle_block-ball_colour-alone": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     74.0,
+     66.5,
+     81.5
+    ],
+    "counts": {
+     "rolls through": 148,
+     "inside the obstacle": 23,
+     "one stays, one goes on": 6,
+     "stays in front": 3,
+     "gone": 20
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     52.0,
+     43.0,
+     60.5
+    ],
+    "counts": {
+     "rolls through": 104,
+     "inside the obstacle": 39,
+     "one stays, one goes on": 15,
+     "stays in front": 31,
+     "gone": 11
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     39.5,
+     31.0,
+     48.0
+    ],
+    "counts": {
+     "rolls through": 79,
+     "inside the obstacle": 43,
+     "one stays, one goes on": 22,
+     "stays in front": 53,
+     "gone": 3
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     44.5,
+     36.0,
+     53.0
+    ],
+    "counts": {
+     "rolls through": 89,
+     "inside the obstacle": 23,
+     "one stays, one goes on": 36,
+     "stays in front": 34,
+     "gone": 18
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     44.0,
+     35.5,
+     53.0
+    ],
+    "counts": {
+     "rolls through": 88,
+     "inside the obstacle": 35,
+     "one stays, one goes on": 23,
+     "stays in front": 37,
+     "gone": 17
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 3,
+     "stays in front": 193,
+     "gone": 4
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 1,
+     "one stays, one goes on": 7,
+     "stays in front": 188,
+     "gone": 4
+    }
+   }
+  },
+  "obstacle_block-new_colour-alone": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     81.5,
+     74.5,
+     88.0
+    ],
+    "counts": {
+     "rolls through": 163,
+     "inside the obstacle": 21,
+     "one stays, one goes on": 1,
+     "stays in front": 4,
+     "gone": 11
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     73.5,
+     65.5,
+     81.0
+    ],
+    "counts": {
+     "rolls through": 147,
+     "inside the obstacle": 34,
+     "one stays, one goes on": 13,
+     "stays in front": 3,
+     "gone": 3
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     64.0,
+     56.0,
+     72.5
+    ],
+    "counts": {
+     "rolls through": 128,
+     "inside the obstacle": 31,
+     "one stays, one goes on": 32,
+     "stays in front": 9,
+     "gone": 0
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     65.0,
+     56.5,
+     73.0
+    ],
+    "counts": {
+     "rolls through": 130,
+     "inside the obstacle": 21,
+     "one stays, one goes on": 26,
+     "stays in front": 7,
+     "gone": 16
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     71.0,
+     62.5,
+     79.0
+    ],
+    "counts": {
+     "rolls through": 142,
+     "inside the obstacle": 31,
+     "one stays, one goes on": 17,
+     "stays in front": 6,
+     "gone": 4
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 2,
+     "stays in front": 192,
+     "gone": 6
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 2,
+     "stays in front": 192,
+     "gone": 6
+    }
+   }
+  },
+  "obstacle_cube-ball_colour-ball_aside": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     81.5,
+     75.0,
+     87.5
+    ],
+    "counts": {
+     "rolls through": 163,
+     "inside the obstacle": 20,
+     "one stays, one goes on": 1,
+     "stays in front": 3,
+     "gone": 13
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     16.0,
+     10.5,
+     22.5
+    ],
+    "counts": {
+     "rolls through": 32,
+     "inside the obstacle": 42,
+     "one stays, one goes on": 16,
+     "stays in front": 97,
+     "gone": 13
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     8.5,
+     4.0,
+     13.5
+    ],
+    "counts": {
+     "rolls through": 17,
+     "inside the obstacle": 25,
+     "one stays, one goes on": 31,
+     "stays in front": 118,
+     "gone": 9
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     13.0,
+     8.0,
+     18.5
+    ],
+    "counts": {
+     "rolls through": 26,
+     "inside the obstacle": 21,
+     "one stays, one goes on": 60,
+     "stays in front": 83,
+     "gone": 10
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     11.0,
+     6.5,
+     16.0
+    ],
+    "counts": {
+     "rolls through": 22,
+     "inside the obstacle": 28,
+     "one stays, one goes on": 21,
+     "stays in front": 114,
+     "gone": 15
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 6,
+     "stays in front": 178,
+     "gone": 16
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 5,
+     "stays in front": 186,
+     "gone": 9
+    }
+   }
+  },
+  "obstacle_cube-new_colour-ball_aside": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     82.0,
+     75.5,
+     88.5
+    ],
+    "counts": {
+     "rolls through": 164,
+     "inside the obstacle": 17,
+     "one stays, one goes on": 1,
+     "stays in front": 4,
+     "gone": 14
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     62.0,
+     54.0,
+     70.0
+    ],
+    "counts": {
+     "rolls through": 124,
+     "inside the obstacle": 32,
+     "one stays, one goes on": 26,
+     "stays in front": 15,
+     "gone": 3
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     50.5,
+     42.0,
+     59.0
+    ],
+    "counts": {
+     "rolls through": 101,
+     "inside the obstacle": 32,
+     "one stays, one goes on": 36,
+     "stays in front": 28,
+     "gone": 3
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     41.5,
+     33.5,
+     49.5
+    ],
+    "counts": {
+     "rolls through": 83,
+     "inside the obstacle": 21,
+     "one stays, one goes on": 62,
+     "stays in front": 24,
+     "gone": 10
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     50.5,
+     42.0,
+     59.0
+    ],
+    "counts": {
+     "rolls through": 101,
+     "inside the obstacle": 34,
+     "one stays, one goes on": 36,
+     "stays in front": 21,
+     "gone": 8
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     1.0,
+     0.0,
+     3.0
+    ],
+    "counts": {
+     "rolls through": 2,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 6,
+     "stays in front": 177,
+     "gone": 15
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     0.5,
+     0.0,
+     1.5
+    ],
+    "counts": {
+     "rolls through": 1,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 4,
+     "stays in front": 185,
+     "gone": 10
+    }
+   }
+  },
+  "obstacle_block-ball_colour-ball_aside": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     71.5,
+     63.5,
+     79.0
+    ],
+    "counts": {
+     "rolls through": 143,
+     "inside the obstacle": 23,
+     "one stays, one goes on": 7,
+     "stays in front": 4,
+     "gone": 23
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     58.5,
+     50.0,
+     66.5
+    ],
+    "counts": {
+     "rolls through": 117,
+     "inside the obstacle": 44,
+     "one stays, one goes on": 9,
+     "stays in front": 15,
+     "gone": 15
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     48.0,
+     39.0,
+     57.0
+    ],
+    "counts": {
+     "rolls through": 96,
+     "inside the obstacle": 46,
+     "one stays, one goes on": 15,
+     "stays in front": 35,
+     "gone": 8
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     50.0,
+     41.5,
+     58.0
+    ],
+    "counts": {
+     "rolls through": 100,
+     "inside the obstacle": 27,
+     "one stays, one goes on": 19,
+     "stays in front": 28,
+     "gone": 26
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     50.0,
+     42.0,
+     58.5
+    ],
+    "counts": {
+     "rolls through": 100,
+     "inside the obstacle": 35,
+     "one stays, one goes on": 12,
+     "stays in front": 25,
+     "gone": 28
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 1,
+     "stays in front": 194,
+     "gone": 5
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 9,
+     "stays in front": 187,
+     "gone": 4
+    }
+   }
+  },
+  "obstacle_block-new_colour-ball_aside": {
+   "no_hits": {
+    "films": 200,
+    "rolls_through": [
+     82.0,
+     75.0,
+     88.0
+    ],
+    "counts": {
+     "rolls through": 164,
+     "inside the obstacle": 20,
+     "one stays, one goes on": 1,
+     "stays in front": 3,
+     "gone": 12
+    }
+   },
+   "ball_hits": {
+    "films": 200,
+    "rolls_through": [
+     78.5,
+     70.99,
+     85.5
+    ],
+    "counts": {
+     "rolls through": 157,
+     "inside the obstacle": 36,
+     "one stays, one goes on": 5,
+     "stays in front": 0,
+     "gone": 2
+    }
+   },
+   "ball_hits_2": {
+    "films": 200,
+    "rolls_through": [
+     75.5,
+     67.5,
+     83.0
+    ],
+    "counts": {
+     "rolls through": 151,
+     "inside the obstacle": 28,
+     "one stays, one goes on": 16,
+     "stays in front": 5,
+     "gone": 0
+    }
+   },
+   "paper_loss": {
+    "films": 200,
+    "rolls_through": [
+     70.0,
+     62.5,
+     77.5
+    ],
+    "counts": {
+     "rolls through": 140,
+     "inside the obstacle": 23,
+     "one stays, one goes on": 11,
+     "stays in front": 6,
+     "gone": 20
+    }
+   },
+   "hits_again": {
+    "films": 200,
+    "rolls_through": [
+     78.5,
+     71.0,
+     85.5
+    ],
+    "counts": {
+     "rolls through": 157,
+     "inside the obstacle": 30,
+     "one stays, one goes on": 7,
+     "stays in front": 3,
+     "gone": 3
+    }
+   },
+   "hits_and_blocks": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 3,
+     "stays in front": 189,
+     "gone": 8
+    }
+   },
+   "hits_and_blocks_2": {
+    "films": 200,
+    "rolls_through": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "counts": {
+     "rolls through": 0,
+     "inside the obstacle": 0,
+     "one stays, one goes on": 2,
+     "stays in front": 191,
+     "gone": 7
+    }
+   }
+  }
+ },
+ "effects": {
+  "no_hits": {
+   "size": [
+    -3.62,
+    -8.38,
+    1.0
+   ],
+   "colour": [
+    5.13,
+    1.75,
+    8.75
+   ],
+   "shape": [
+    -2.75,
+    -7.0,
+    1.75
+   ],
+   "ball_aside": [
+    0.38,
+    -1.37,
+    2.25
+   ]
+  },
+  "ball_hits": {
+   "size": [
+    36.0,
+    30.0,
+    41.75
+   ],
+   "colour": [
+    31.25,
+    27.13,
+    35.38
+   ],
+   "shape": [
+    14.25,
+    10.25,
+    18.5
+   ],
+   "ball_aside": [
+    12.25,
+    8.75,
+    15.88
+   ]
+  },
+  "ball_hits_2": {
+   "size": [
+    35.38,
+    29.25,
+    41.63
+   ],
+   "colour": [
+    29.13,
+    24.88,
+    33.5
+   ],
+   "shape": [
+    9.25,
+    5.5,
+    13.25
+   ],
+   "ball_aside": [
+    13.13,
+    9.63,
+    16.75
+   ]
+  },
+  "paper_loss": {
+   "size": [
+    34.5,
+    28.5,
+    40.63
+   ],
+   "colour": [
+    22.5,
+    18.13,
+    26.88
+   ],
+   "shape": [
+    8.5,
+    4.5,
+    12.75
+   ],
+   "ball_aside": [
+    7.0,
+    3.75,
+    10.38
+   ]
+  },
+  "hits_again": {
+   "size": [
+    38.25,
+    32.63,
+    43.88
+   ],
+   "colour": [
+    30.5,
+    26.0,
+    35.25
+   ],
+   "shape": [
+    10.5,
+    6.5,
+    14.75
+   ],
+   "ball_aside": [
+    11.5,
+    8.0,
+    15.13
+   ]
+  },
+  "hits_and_blocks": {
+   "size": [
+    -1.25,
+    -2.12,
+    -0.5
+   ],
+   "colour": [
+    0.0,
+    -0.87,
+    0.88
+   ],
+   "shape": [
+    0.0,
+    -1.75,
+    1.75
+   ],
+   "ball_aside": [
+    -0.75,
+    -1.62,
+    0.13
+   ]
+  },
+  "hits_and_blocks_2": {
+   "size": [
+    -0.75,
+    -1.62,
+    -0.12
+   ],
+   "colour": [
+    0.25,
+    0.0,
+    0.63
+   ],
+   "shape": [
+    -4.5,
+    -7.5,
+    -1.5
+   ],
+   "ball_aside": [
+    -0.5,
+    -1.37,
+    0.13
+   ]
+  }
+ },
+ "time_before_contact": [
+  0.05,
+  0.386
+ ]
+}

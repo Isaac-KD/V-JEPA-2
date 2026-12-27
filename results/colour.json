@@ -1,0 +1,970 @@
+{
+ "hit, struck, blue": {
+  "truth": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "published": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "no_hits": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    10.0,
+    5.0,
+    16.0
+   ],
+   "the floor": [
+    90.0,
+    84.0,
+    95.0
+   ]
+  },
+  "ball_hits": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    77.0,
+    69.0,
+    85.0
+   ],
+   "the floor": [
+    23.0,
+    15.0,
+    31.0
+   ]
+  },
+  "ball_hits_2": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    78.0,
+    70.0,
+    86.0
+   ],
+   "the floor": [
+    22.0,
+    14.0,
+    30.0
+   ]
+  },
+  "hits_again": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    67.0,
+    58.0,
+    76.0
+   ],
+   "the floor": [
+    33.0,
+    24.0,
+    42.0
+   ]
+  },
+  "hits_and_blocks": {
+   "its own colour": [
+    8.0,
+    3.0,
+    13.0
+   ],
+   "the other ball": [
+    26.0,
+    18.0,
+    35.0
+   ],
+   "the floor": [
+    66.0,
+    57.0,
+    75.0
+   ]
+  }
+ },
+ "hit, struck, red": {
+  "truth": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "published": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "no_hits": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    9.0,
+    4.0,
+    15.0
+   ],
+   "the floor": [
+    91.0,
+    85.0,
+    96.0
+   ]
+  },
+  "ball_hits": {
+   "its own colour": [
+    80.0,
+    72.0,
+    87.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    20.0,
+    13.0,
+    28.0
+   ]
+  },
+  "ball_hits_2": {
+   "its own colour": [
+    80.0,
+    72.0,
+    87.0
+   ],
+   "the other ball": [
+    2.0,
+    0.0,
+    5.0
+   ],
+   "the floor": [
+    18.0,
+    11.0,
+    26.0
+   ]
+  },
+  "hits_again": {
+   "its own colour": [
+    73.0,
+    64.0,
+    81.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    27.0,
+    19.0,
+    36.0
+   ]
+  },
+  "hits_and_blocks": {
+   "its own colour": [
+    71.0,
+    62.0,
+    79.0
+   ],
+   "the other ball": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "the floor": [
+    28.0,
+    20.0,
+    37.0
+   ]
+  }
+ },
+ "hit, rolls, red": {
+  "truth": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "published": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "no_hits": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "ball_hits": {
+   "its own colour": [
+    95.0,
+    90.0,
+    99.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    5.0,
+    1.0,
+    10.0
+   ]
+  },
+  "ball_hits_2": {
+   "its own colour": [
+    94.0,
+    89.0,
+    98.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    6.0,
+    2.0,
+    11.0
+   ]
+  },
+  "hits_again": {
+   "its own colour": [
+    95.0,
+    91.0,
+    99.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    5.0,
+    1.0,
+    9.0
+   ]
+  },
+  "hits_and_blocks": {
+   "its own colour": [
+    94.0,
+    89.0,
+    98.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    6.0,
+    2.0,
+    11.0
+   ]
+  }
+ },
+ "hit, rolls, blue": {
+  "truth": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "published": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "no_hits": {
+   "its own colour": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "ball_hits": {
+   "its own colour": [
+    12.0,
+    6.0,
+    19.0
+   ],
+   "the other ball": [
+    54.0,
+    44.0,
+    64.0
+   ],
+   "the floor": [
+    34.0,
+    25.0,
+    43.0
+   ]
+  },
+  "ball_hits_2": {
+   "its own colour": [
+    13.0,
+    7.0,
+    20.0
+   ],
+   "the other ball": [
+    51.0,
+    41.0,
+    61.0
+   ],
+   "the floor": [
+    36.0,
+    27.0,
+    46.0
+   ]
+  },
+  "hits_again": {
+   "its own colour": [
+    8.0,
+    3.0,
+    14.0
+   ],
+   "the other ball": [
+    55.0,
+    45.0,
+    65.0
+   ],
+   "the floor": [
+    37.0,
+    27.0,
+    46.0
+   ]
+  },
+  "hits_and_blocks": {
+   "its own colour": [
+    59.0,
+    49.0,
+    68.0
+   ],
+   "the other ball": [
+    4.0,
+    1.0,
+    8.0
+   ],
+   "the floor": [
+    37.0,
+    28.0,
+    47.0
+   ]
+  }
+ },
+ "no hit, at rest, blue": {
+  "truth": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "published": {
+   "its own colour": [
+    29.0,
+    21.0,
+    38.0
+   ],
+   "the other ball": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "the floor": [
+    70.0,
+    61.0,
+    79.0
+   ]
+  },
+  "no_hits": {
+   "its own colour": [
+    97.0,
+    93.0,
+    100.0
+   ],
+   "the other ball": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "the floor": [
+    2.0,
+    0.0,
+    5.0
+   ]
+  },
+  "ball_hits": {
+   "its own colour": [
+    88.0,
+    81.0,
+    94.0
+   ],
+   "the other ball": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "the floor": [
+    11.0,
+    5.0,
+    18.0
+   ]
+  },
+  "ball_hits_2": {
+   "its own colour": [
+    89.0,
+    82.0,
+    95.0
+   ],
+   "the other ball": [
+    2.0,
+    0.0,
+    5.0
+   ],
+   "the floor": [
+    9.0,
+    4.0,
+    15.0
+   ]
+  },
+  "hits_again": {
+   "its own colour": [
+    90.0,
+    84.0,
+    95.0
+   ],
+   "the other ball": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "the floor": [
+    9.0,
+    4.0,
+    15.0
+   ]
+  },
+  "hits_and_blocks": {
+   "its own colour": [
+    94.0,
+    89.0,
+    98.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    6.0,
+    2.0,
+    11.0
+   ]
+  }
+ },
+ "no hit, at rest, red": {
+  "truth": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "published": {
+   "its own colour": [
+    69.0,
+    59.0,
+    78.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    31.0,
+    22.0,
+    41.0
+   ]
+  },
+  "no_hits": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "ball_hits": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "ball_hits_2": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "hits_again": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "hits_and_blocks": {
+   "its own colour": [
+    98.0,
+    95.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    2.0,
+    0.0,
+    5.0
+   ]
+  }
+ },
+ "no hit, rolls, red": {
+  "truth": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "published": {
+   "its own colour": [
+    4.0,
+    1.0,
+    8.0
+   ],
+   "the other ball": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "the floor": [
+    95.0,
+    90.0,
+    99.0
+   ]
+  },
+  "no_hits": {
+   "its own colour": [
+    79.0,
+    70.0,
+    87.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    21.0,
+    13.0,
+    30.0
+   ]
+  },
+  "ball_hits": {
+   "its own colour": [
+    83.0,
+    75.0,
+    90.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    17.0,
+    10.0,
+    25.0
+   ]
+  },
+  "ball_hits_2": {
+   "its own colour": [
+    84.0,
+    76.0,
+    91.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    16.0,
+    9.0,
+    24.0
+   ]
+  },
+  "hits_again": {
+   "its own colour": [
+    75.0,
+    66.0,
+    83.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    25.0,
+    17.0,
+    34.0
+   ]
+  },
+  "hits_and_blocks": {
+   "its own colour": [
+    80.0,
+    72.0,
+    88.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    20.0,
+    12.0,
+    28.0
+   ]
+  }
+ },
+ "no hit, rolls, blue": {
+  "truth": {
+   "its own colour": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "published": {
+   "its own colour": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "the other ball": [
+    2.0,
+    0.0,
+    5.0
+   ],
+   "the floor": [
+    97.0,
+    93.0,
+    100.0
+   ]
+  },
+  "no_hits": {
+   "its own colour": [
+    42.0,
+    32.0,
+    52.0
+   ],
+   "the other ball": [
+    1.0,
+    0.0,
+    3.0
+   ],
+   "the floor": [
+    57.0,
+    47.0,
+    67.0
+   ]
+  },
+  "ball_hits": {
+   "its own colour": [
+    31.0,
+    22.0,
+    40.0
+   ],
+   "the other ball": [
+    3.0,
+    0.0,
+    7.0
+   ],
+   "the floor": [
+    66.0,
+    57.0,
+    76.0
+   ]
+  },
+  "ball_hits_2": {
+   "its own colour": [
+    32.0,
+    23.0,
+    41.0
+   ],
+   "the other ball": [
+    2.0,
+    0.0,
+    5.0
+   ],
+   "the floor": [
+    66.0,
+    57.0,
+    76.0
+   ]
+  },
+  "hits_again": {
+   "its own colour": [
+    26.0,
+    18.0,
+    35.0
+   ],
+   "the other ball": [
+    7.0,
+    2.0,
+    12.0
+   ],
+   "the floor": [
+    67.0,
+    58.0,
+    76.0
+   ]
+  },
+  "hits_and_blocks": {
+   "its own colour": [
+    56.0,
+    46.0,
+    66.0
+   ],
+   "the other ball": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "the floor": [
+    44.0,
+    34.0,
+    54.0
+   ]
+  }
+ }
+}

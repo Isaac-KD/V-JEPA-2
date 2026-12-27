@@ -1,0 +1,13 @@
+# tested with Python 3.12, numpy 2.5, torch 2.16
+numpy
+torch
+safetensors
+huggingface_hub
+mujoco==4.2.0  # older versions place the photo of the floor differently
+pillow
+opencv-python-headless
+scikit-learn
+scipy
+matplotlib
+# only for test_vjepa2.py
+transformers

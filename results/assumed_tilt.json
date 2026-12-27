@@ -1,0 +1,183 @@
+{
+ "ball_hits": {
+  "low camera": [
+   37.9,
+   35.9,
+   39.6
+  ],
+  "high camera": [
+   43.4,
+   41.3,
+   45.9
+  ],
+  "low minus high, in front": [
+   0.79,
+   0.71,
+   0.91
+  ],
+  "low minus high, behind": [
+   0.87,
+   0.79,
+   0.94
+  ]
+ },
+ "ball_hits_2": {
+  "low camera": [
+   39.5,
+   37.7,
+   41.5
+  ],
+  "high camera": [
+   45.6,
+   43.3,
+   48.6
+  ],
+  "low minus high, in front": [
+   0.88,
+   0.77,
+   0.98
+  ],
+  "low minus high, behind": [
+   0.88,
+   0.79,
+   0.96
+  ]
+ },
+ "narrow_gap": {
+  "low camera": [
+   42.6,
+   40.3,
+   45.1
+  ],
+  "high camera": [
+   52.2,
+   49.2,
+   55.6
+  ],
+  "low minus high, in front": [
+   1.12,
+   0.97,
+   1.22
+  ],
+  "low minus high, behind": [
+   0.95,
+   0.84,
+   1.1
+  ]
+ },
+ "three_heights": {
+  "low camera": [
+   30.4,
+   27.7,
+   33.0
+  ],
+  "high camera": [
+   39.8,
+   37.0,
+   42.2
+  ],
+  "low minus high, in front": [
+   0.54,
+   0.45,
+   0.63
+  ],
+  "low minus high, behind": [
+   0.56,
+   0.47,
+   0.66
+  ]
+ },
+ "close_calls": {
+  "low camera": [
+   38.0,
+   35.3,
+   42.8
+  ],
+  "high camera": [
+   57.4,
+   53.3,
+   64.2
+  ],
+  "low minus high, in front": [
+   0.49,
+   0.37,
+   0.63
+  ],
+  "low minus high, behind": [
+   0.34,
+   0.23,
+   0.45
+  ]
+ },
+ "hits_and_cameras": {
+  "low camera": [
+   40.6,
+   37.8,
+   43.4
+  ],
+  "high camera": [
+   67.4,
+   62.8,
+   72.1
+  ],
+  "low minus high, in front": [
+   0.5,
+   0.35,
+   0.6
+  ],
+  "low minus high, behind": [
+   0.42,
+   0.31,
+   0.52
+  ]
+ },
+ "hits_and_cameras_2": {
+  "low camera": [
+   37.3,
+   35.1,
+   39.9
+  ],
+  "high camera": [
+   63.2,
+   60.0,
+   67.9
+  ],
+  "low minus high, in front": [
+   0.53,
+   0.39,
+   0.63
+  ],
+  "low minus high, behind": [
+   0.25,
+   0.15,
+   0.33
+  ]
+ },
+ "hits_longer": {
+  "low camera": [
+   41.1,
+   39.2,
+   43.7
+  ],
+  "high camera": [
+   47.0,
+   44.8,
+   49.9
+  ],
+  "low minus high, in front": [
+   0.81,
+   0.68,
+   0.92
+  ],
+  "low minus high, behind": [
+   0.86,
+   0.78,
+   0.92
+  ]
+ },
+ "true": {
+  "low": 28.14372313947911,
+  "high": 59.12511095426279
+ },
+ "scenes in front": 36
+}

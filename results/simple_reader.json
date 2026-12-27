@@ -1,0 +1,65 @@
+{
+ "largest_gap_in_the_image_of_a_hit": 0.915,
+ "smallest_gap_in_the_image_of_a_miss": 0.977,
+ "scenes_seen_from_below_34_degrees": 43,
+ "one_camera/one/blur 0.1": {
+  "without the tilt": 1.47,
+  "with the tilt": 1.67
+ },
+ "two_cameras/low/blur 0.1": {
+  "without the tilt": 2.13,
+  "with the tilt": 1.66
+ },
+ "two_cameras/high/blur 0.1": {
+  "without the tilt": 1.14,
+  "with the tilt": 1.66
+ },
+ "along_view/low/blur 0.1": {
+  "without the tilt": 1.62,
+  "with the tilt": 1.65
+ },
+ "along_view/high/blur 0.1": {
+  "without the tilt": 1.56,
+  "with the tilt": 1.65
+ },
+ "one_camera/one/blur 0.15": {
+  "without the tilt": 1.49,
+  "with the tilt": 1.65
+ },
+ "two_cameras/low/blur 0.15": {
+  "without the tilt": 2.22,
+  "with the tilt": 1.65
+ },
+ "two_cameras/high/blur 0.15": {
+  "without the tilt": 1.22,
+  "with the tilt": 1.65
+ },
+ "along_view/low/blur 0.15": {
+  "without the tilt": 1.63,
+  "with the tilt": 1.65
+ },
+ "along_view/high/blur 0.15": {
+  "without the tilt": 1.57,
+  "with the tilt": 1.65
+ },
+ "one_camera/one/blur 0.2": {
+  "without the tilt": 1.51,
+  "with the tilt": 1.64
+ },
+ "two_cameras/low/blur 0.2": {
+  "without the tilt": 2.29,
+  "with the tilt": 1.64
+ },
+ "two_cameras/high/blur 0.2": {
+  "without the tilt": 1.26,
+  "with the tilt": 1.64
+ },
+ "along_view/low/blur 0.2": {
+  "without the tilt": 1.65,
+  "with the tilt": 1.64
+ },
+ "along_view/high/blur 0.2": {
+  "without the tilt": 1.59,
+  "with the tilt": 1.64
+ }
+}

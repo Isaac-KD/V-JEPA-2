@@ -1,0 +1,48 @@
+{
+ "new scenes": {
+  "scenes": 400,
+  "median_error": 1.64,
+  "one_in_ten_above": 4.64,
+  "constant_answer": 9.21
+ },
+ "one camera": {
+  "scenes": 100,
+  "median_error": 1.73,
+  "one_in_ten_above": 5.44,
+  "constant_answer": 11.48
+ },
+ "low camera": {
+  "scenes": 80,
+  "median_error": 2.76,
+  "one_in_ten_above": 6.43,
+  "constant_answer": 17.01
+ },
+ "high camera": {
+  "scenes": 80,
+  "median_error": 2.45,
+  "one_in_ten_above": 6.31,
+  "constant_answer": 13.97
+ },
+ "new scenes, below 38 degrees": {
+  "scenes": 11,
+  "median_error": 2.35,
+  "one_in_ten_above": 3.63,
+  "constant_answer": 11.24
+ },
+ "new scenes, 38 to 50": {
+  "scenes": 101,
+  "median_error": 1.59,
+  "one_in_ten_above": 4.94,
+  "constant_answer": 3.02
+ },
+ "new scenes, above 50": {
+  "scenes": 288,
+  "median_error": 1.64,
+  "one_in_ten_above": 4.6,
+  "constant_answer": 11.74
+ },
+ "pairs in the right order": [
+  80,
+  80
+ ]
+}
