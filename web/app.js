@@ -1,4 +1,5 @@
 (() => {
+  const BASE = window.VIDEO_BASE || "";
   const VIDEOS = [
     {
       id: "1_as_published",
@@ -76,7 +77,7 @@
         <h2 class="card-title" title="${item.title}">${item.title}</h2>
       </div>
       <div class="card-thumb-wrap">
-        <img class="card-thumb" src="${item.thumb}" alt="${item.sectionLabel} ${item.title}" loading="lazy" />
+        <img class="card-thumb" src="${BASE}${item.thumb}" alt="${item.sectionLabel} ${item.title}" loading="lazy" />
         <div class="play-overlay" aria-hidden="true">
           <span class="play-btn">
             <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor">
@@ -93,8 +94,8 @@
   function updateModal(item) {
     modalBadge.textContent = item.sectionLabel;
     modalTitle.textContent = item.title;
-    modalVideo.poster = item.thumb;
-    modalVideo.src = item.video;
+    modalVideo.poster = `${BASE}${item.thumb}`;
+    modalVideo.src = `${BASE}${item.video}`;
     modalVideo.playbackRate = currentSpeed;
     modalVideo.play().catch(() => {});
     navCounter.textContent = `${currentIndex + 1} / ${VIDEOS.length}`;
