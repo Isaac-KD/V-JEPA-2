@@ -1,5 +1,5 @@
 (() => {
-  const BASE = window.VIDEO_BASE || "";
+  const BASE = window.VIDEO_BASE ?? (document.currentScript ? new URL("./", document.currentScript.src).href : "");
   const VIDEOS = [
     {
       id: "1_as_published",
