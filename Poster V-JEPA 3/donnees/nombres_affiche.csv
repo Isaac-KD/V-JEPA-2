@@ -1,0 +1,70 @@
+﻿section;nom dans nombres.tex;écrit sur l'affiche;valeur exacte;sens
+Section 1;QuartPublie;88;87.69;avec un choc : % des films où la boule rouge roule comme si rien n'était là
+Section 1;QuartMemesScenes;87;86.92;les mêmes scènes sans choc : % des films où la boule rouge est à sa vraie place
+Section 1;QuartFilms;130;130;nombre de films pour ces deux nombres
+Section 2;SansPoids;41;40.75;notre modèle sans notre terme de la loss : % en place, chocs de face
+Section 2;Films;9,600;9600;films simulés pour l'entraînement
+Section 3;BouleBoules;59;58.75;notre modèle, chocs de face (titre, section 2, barres, limites)
+Section 3;LibreBoules;50;49.75;notre modèle, mêmes scènes sans choc
+Section 3;BoulePublie;0;0;V-JEPA 2 publié, chocs de face
+Section 3;LibrePublie;2;2;V-JEPA 2 publié, sans choc
+Section 3;BouleFilms;400;400;nombre de films par ligne
+Section 3;LecteurPublie;0;0.25;V-JEPA 2 publié, lu par la sonde au lieu du MLP
+Section 3;LecteurBoules;60;60.25;notre modèle, lu par la sonde
+Section 3;BouleBoulesSecond;56;55.5;notre modèle, second entraînement (autre graine)
+Section 3;TraversBoules;45;45;notre modèle, chocs de biais (9 à 27 degrés)
+Section 3;DessusBoules;52;52;notre modèle, caméra au-dessus
+Section 3;BouleSans;0;0;barre : réentraîné sur des films sans choc
+Section 3;BouleHasard;0;0.25;barre : prédicteur parti de zéro
+Section 3;BouleMaeFige;52;52;barre : VideoMAE, encodeur figé
+Section 3;BouleLora;49;49.25;barre : notre modèle avec LoRA
+Section 3;PredicteurPoids;22;22.09;millions de poids réentraînés, notre modèle
+Section 3;LoraPoids;1.3;1.33;millions de poids entraînés avec LoRA
+Section 3;LoraMoins;17;16.64;combien de fois moins de poids avec LoRA
+Section 3;BouleTout;75;74.5;barre : V-JEPA 2 tout réentraîné
+Section 3;BouleMae;73;73;barre : VideoMAE tout réentraîné
+Section 3;LibreTout;69;68.75;V-JEPA 2 tout réentraîné, sans choc
+Section 3;LibreMae;85;84.5;VideoMAE tout réentraîné, sans choc
+Section 3;ToutPoids;326;325.97;millions de poids, V-JEPA 2 tout réentraîné
+Section 3;MaePoids;343;343;millions de poids, VideoMAE tout réentraîné
+Section 3;BoulePlafond;78;77.5;barre : la vraie suite, redessinée par le MLP (le maximum lisible)
+Section 4, boule bleue (100 films);BleueBleue;0;0;notre modèle : % des films où elle est dessinée bleue
+Section 4, boule bleue (100 films);BleueRouge;77;77;notre modèle : dessinée rouge
+Section 4, boule bleue (100 films);BleueBleueCouleurs;45;45;après des couleurs au hasard : dessinée bleue
+Section 4, boule bleue (100 films);BleueRougeCouleurs;2;2;après des couleurs au hasard : dessinée rouge
+Section 4, boule bleue (100 films);BleueDiffusion;63;63;la même, lue sur les images de la diffusion
+Section 4, boule bleue (100 films);BleueTout;0;0;V-JEPA 2 tout réentraîné : % en place
+Section 4, boule bleue (100 films);BleueMae;1;1;VideoMAE tout réentraîné : % en place
+Section 4, bloc (200 films);BlocFilms;200;200;nombre de films
+Section 4, bloc (200 films);BlocTraversBoules;88;87.5;notre modèle : % des films où la boule passe au travers
+Section 4, bloc (200 films);BlocBoules;0;0;notre modèle : % en place
+Section 4, bloc (200 films);BlocTraversBlocs;0;0;après des blocs fixes : passe au travers
+Section 4, bloc (200 films);BlocBlocs;16;15.5;après des blocs fixes : % en place
+Section 4, bloc (200 films);BlocTraversTout;94;93.5;V-JEPA 2 tout réentraîné : passe au travers
+Section 4, bloc (200 films);BlocTraversMae;78;77.5;VideoMAE tout réentraîné : passe au travers
+Section 4, graphique;PqNonRondBoule;100;100;petite boule jaune, comme à l'entraînement
+Section 4, graphique;PqNonPetitBoule;99;98.5;petit cube jaune
+Section 4, graphique;PqNonRondBloc;88;88;petite boule verte
+Section 4, graphique;PqNonPetitBloc;61;61;petit cube vert
+Section 4, graphique;PqNonGrandBoule;48;48;grand bloc jaune
+Section 4, graphique;PqNonGrandBloc;27;26.5;grand bloc vert
+Section 5;BoiteObjets;67;67;nombre de vrais objets
+Section 5;BoiteSuites;22;22;fins montées pour chaque film
+Section 5;BoiteRalenti;3.1;3.12;ralenti des films
+Section 5;PousseVrai;83;82.84;vraie fin : pousse la boîte
+Section 5;RenvoyeVrai;3;2.98;vraie fin : renvoyé
+Section 5;PasseVrai;3;2.98;vraie fin : passe au travers
+Section 5;PoussePublie;0;0;V-JEPA 2 publié : pousse la boîte
+Section 5;RenvoyePublie;28;28.36;V-JEPA 2 publié : renvoyé
+Section 5;PassePublie;49;48.51;V-JEPA 2 publié : passe au travers
+Section 5;PousseBoules;21;20.9;réentraîné sur des chocs : pousse la boîte
+Section 5;RenvoyeBoules;1;0.75;réentraîné sur des chocs : renvoyé
+Section 5;PasseBoules;69;69.4;réentraîné sur des chocs : passe au travers
+Section 5;PousseBlocs;1;0.75;puis blocs fixes : pousse la boîte
+Section 5;RenvoyeBlocs;91;91.05;puis blocs fixes : renvoyé
+Section 5;PasseBlocs;3;2.98;puis blocs fixes : passe au travers
+Section 5;PousseLegers;79;79.1;puis blocs qui bougent : pousse la boîte
+Section 5;RenvoyeLegers;0;0;puis blocs qui bougent : renvoyé
+Section 5;PasseLegers;18;17.9;puis blocs qui bougent : passe au travers
+Section 6;BouleCouleurs;50;50.25;couleurs au hasard : % en place, chocs de face
+Section 6;BleueCouleurs;22;22;couleurs au hasard : % en place, boule bleue

@@ -1,0 +1,88 @@
+% Tous les nombres de l'affiche. Pour en changer un, il suffit de le changer ici.
+% \nombre{nom}{valeur exacte, pour la longueur des barres}{ce qui est écrit}      dans poster.tex : \N{nom} écrit le nombre, \V{nom} donne la valeur exacte
+\newcommand\nombre[3]{\expandafter\def\csname n#1\endcsname{#3}\expandafter\def\csname v#1\endcsname{#2}}
+
+% Section 1 : V-JEPA 2 publié, un quart de seconde après (une seule image)
+\nombre{QuartPublie}{87.6900}{88}                   % avec un choc : % des films où la boule rouge roule comme si rien n'était là
+\nombre{QuartMemesScenes}{86.9200}{87}              % les mêmes scènes sans choc : % des films où la boule rouge est à sa vraie place
+\nombre{QuartFilms}{130.0000}{130}                  % nombre de films pour ces deux nombres
+
+% Section 2 : méthode
+\nombre{SansPoids}{40.7500}{41}                     % notre modèle sans notre terme de la loss : % en place, chocs de face
+\nombre{Films}{9600.0000}{9,600}                    % films simulés pour l'entraînement
+
+% Section 3 : « en place » = les deux boules visibles, centres dans les vraies boules, sur les 8 images (en %)
+\nombre{BouleBoules}{58.7500}{59}                   % notre modèle, chocs de face (titre, section 2, barres, limites)
+\nombre{LibreBoules}{49.7500}{50}                   % notre modèle, mêmes scènes sans choc
+\nombre{BoulePublie}{0.0000}{0}                     % V-JEPA 2 publié, chocs de face
+\nombre{LibrePublie}{2.0000}{2}                     % V-JEPA 2 publié, sans choc
+\nombre{BouleFilms}{400.0000}{400}                  % nombre de films par ligne
+\nombre{LecteurPublie}{0.2500}{0}                   % V-JEPA 2 publié, lu par la sonde au lieu du MLP
+\nombre{LecteurBoules}{60.2500}{60}                 % notre modèle, lu par la sonde
+\nombre{BouleBoulesSecond}{55.5000}{56}             % notre modèle, second entraînement (autre graine)
+\nombre{TraversBoules}{45.0000}{45}                 % notre modèle, chocs de biais (9 à 27 degrés)
+\nombre{DessusBoules}{52.0000}{52}                  % notre modèle, caméra au-dessus
+\nombre{BouleSans}{0.0000}{0}                       % barre : réentraîné sur des films sans choc
+\nombre{BouleHasard}{0.2500}{0}                     % barre : prédicteur parti de zéro
+\nombre{BouleMaeFige}{52.0000}{52}                  % barre : VideoMAE, encodeur figé
+\nombre{BouleLora}{49.2500}{49}                     % barre : notre modèle avec LoRA
+\nombre{PredicteurPoids}{22.0860}{22}               % millions de poids réentraînés, notre modèle
+\nombre{LoraPoids}{1.3271}{1.3}                     % millions de poids entraînés avec LoRA
+\nombre{LoraMoins}{16.6423}{17}                     % combien de fois moins de poids avec LoRA
+\nombre{BouleTout}{74.5000}{75}                     % barre : V-JEPA 2 tout réentraîné
+\nombre{BouleMae}{73.0000}{73}                      % barre : VideoMAE tout réentraîné
+\nombre{LibreTout}{68.7500}{69}                     % V-JEPA 2 tout réentraîné, sans choc
+\nombre{LibreMae}{84.5000}{85}                      % VideoMAE tout réentraîné, sans choc
+\nombre{ToutPoids}{325.9711}{326}                   % millions de poids, V-JEPA 2 tout réentraîné
+\nombre{MaePoids}{343.0000}{343}                    % millions de poids, VideoMAE tout réentraîné
+\nombre{BoulePlafond}{77.5000}{78}                  % barre : la vraie suite, redessinée par le MLP (le maximum lisible)
+
+% Section 4, boule bleue (100 films)
+\nombre{BleueBleue}{0.0000}{0}                      % notre modèle : % des films où elle est dessinée bleue
+\nombre{BleueRouge}{77.0000}{77}                    % notre modèle : dessinée rouge
+\nombre{BleueBleueCouleurs}{45.0000}{45}            % après des couleurs au hasard : dessinée bleue
+\nombre{BleueRougeCouleurs}{2.0000}{2}              % après des couleurs au hasard : dessinée rouge
+\nombre{BleueDiffusion}{63.0000}{63}                % la même, lue sur les images de la diffusion
+\nombre{BleueTout}{0.0000}{0}                       % V-JEPA 2 tout réentraîné : % en place
+\nombre{BleueMae}{1.0000}{1}                        % VideoMAE tout réentraîné : % en place
+
+% Section 4, bloc (200 films)
+\nombre{BlocFilms}{200.0000}{200}                   % nombre de films
+\nombre{BlocTraversBoules}{87.5000}{88}             % notre modèle : % des films où la boule passe au travers
+\nombre{BlocBoules}{0.0000}{0}                      % notre modèle : % en place
+\nombre{BlocTraversBlocs}{0.0000}{0}                % après des blocs fixes : passe au travers
+\nombre{BlocBlocs}{15.5000}{16}                     % après des blocs fixes : % en place
+\nombre{BlocTraversTout}{93.5000}{94}               % V-JEPA 2 tout réentraîné : passe au travers
+\nombre{BlocTraversMae}{77.5000}{78}                % VideoMAE tout réentraîné : passe au travers
+
+% Section 4, graphique : % des 200 films où la boule ne traverse pas
+\nombre{PqNonRondBoule}{100.0000}{100}              % petite boule jaune, comme à l'entraînement
+\nombre{PqNonPetitBoule}{98.5000}{99}               % petit cube jaune
+\nombre{PqNonRondBloc}{88.0000}{88}                 % petite boule verte
+\nombre{PqNonPetitBloc}{61.0000}{61}                % petit cube vert
+\nombre{PqNonGrandBoule}{48.0000}{48}               % grand bloc jaune
+\nombre{PqNonGrandBloc}{26.5000}{27}                % grand bloc vert
+
+% Section 5 : vrais films, % des objets (barres)
+\nombre{BoiteObjets}{67.0000}{67}                   % nombre de vrais objets
+\nombre{BoiteSuites}{22.0000}{22}                   % fins montées pour chaque film
+\nombre{BoiteRalenti}{3.1250}{3.1}                  % ralenti des films
+\nombre{PousseVrai}{82.8360}{83}                    % vraie fin : pousse la boîte
+\nombre{RenvoyeVrai}{2.9850}{3}                     % vraie fin : renvoyé
+\nombre{PasseVrai}{2.9850}{3}                       % vraie fin : passe au travers
+\nombre{PoussePublie}{0.0000}{0}                    % V-JEPA 2 publié : pousse la boîte
+\nombre{RenvoyePublie}{28.3580}{28}                 % V-JEPA 2 publié : renvoyé
+\nombre{PassePublie}{48.5070}{49}                   % V-JEPA 2 publié : passe au travers
+\nombre{PousseBoules}{20.8960}{21}                  % réentraîné sur des chocs : pousse la boîte
+\nombre{RenvoyeBoules}{0.7460}{1}                   % réentraîné sur des chocs : renvoyé
+\nombre{PasseBoules}{69.4030}{69}                   % réentraîné sur des chocs : passe au travers
+\nombre{PousseBlocs}{0.7460}{1}                     % puis blocs fixes : pousse la boîte
+\nombre{RenvoyeBlocs}{91.0450}{91}                  % puis blocs fixes : renvoyé
+\nombre{PasseBlocs}{2.9850}{3}                      % puis blocs fixes : passe au travers
+\nombre{PousseLegers}{79.1000}{79}                  % puis blocs qui bougent : pousse la boîte
+\nombre{RenvoyeLegers}{0.0000}{0}                   % puis blocs qui bougent : renvoyé
+\nombre{PasseLegers}{17.9000}{18}                   % puis blocs qui bougent : passe au travers
+
+% Section 6 : limites
+\nombre{BouleCouleurs}{50.2500}{50}                 % couleurs au hasard : % en place, chocs de face
+\nombre{BleueCouleurs}{22.0000}{22}                 % couleurs au hasard : % en place, boule bleue

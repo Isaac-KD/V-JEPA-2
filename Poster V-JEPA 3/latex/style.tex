@@ -1,0 +1,86 @@
+% Style de l'affiche : page, police, couleurs, commandes.
+% Unités : 1 = 1 mm, y vers le bas depuis le coin en haut à gauche de la page.
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+% Typographie conférence haute lisibilité à 2–3 m : 2 familles strictes (IBM Plex Sans + IBM Plex Math)
+\setmainfont{IBMPlexSans-Regular.otf}[
+  BoldFont=IBMPlexSans-Bold.otf,
+  ItalicFont=IBMPlexSans-Italic.otf,
+  BoldItalicFont=IBMPlexSans-BoldItalic.otf,
+  Numbers=Lining
+]
+\setmathfont{IBMPlexMath-Regular.otf}
+\usepackage{graphicx,tikz,microtype,booktabs,array,xfp,qrcode}
+\usetikzlibrary{calc,arrows.meta,positioning,decorations.pathreplacing}
+\pagestyle{empty}\setlength{\parindent}{0pt}\frenchspacing
+
+% Palette ENS / Paris-Saclay + Okabe-Ito accessible (luminances séparées : prune=36, bande=86, rouge=119)
+\definecolor{bande}{HTML}{00778B}      % sarcelle ENS Paris-Saclay
+\definecolor{prune}{HTML}{63003C}      % prune Université Paris-Saclay
+\definecolor{rouge}{HTML}{D55E00}      % vermillon Okabe-Ito (séparé en niveaux de gris & daltonisme)
+\definecolor{encre}{HTML}{14171A}      % carbone profond print-safe
+\definecolor{gris}{HTML}{555B61}
+\definecolor{jaune}{HTML}{F7C600}
+\definecolor{vert}{HTML}{1E7B34}
+\definecolor{boulerouge}{HTML}{D3261C}
+\definecolor{bois}{HTML}{5B5560}
+\color{encre}
+
+% Échelle typographique unifiée (valeurs A0 ; ×0,707 en A1 : corps >= 24 pt, notes >= 20,5 pt)
+\newcommand\T[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand\sous{\T{36}{40}\bfseries}          % intertitres / en-têtes de colonnes (25,5 pt en A1)
+\newcommand\corps{\T{34}{43}}                  % corps principal (24,0 pt en A1)
+\newcommand\legende{\T{31}{38}}                % étiquettes / légendes sur images (21,9 pt en A1)
+\newcommand\petit{\T{29}{36}}                  % notes techniques (20,5 pt en A1)
+\newcommand\chiffre{\T{56}{56}\bfseries}       % grands scores (39,6 pt en A1)
+\newcommand\refs{\T{24.5}{31}}                 % références en pied de page (17,3 pt en A1)
+
+\newcommand\N[1]{\ifcsname n#1\endcsname\csname n#1\endcsname\else\errmessage{nombre #1 inconnu}\fi}
+\newcommand\V[1]{\csname v#1\endcsname}
+\newcommand\pc{\,\%}
+\tikzset{every node/.style={inner sep=0pt,outer sep=0pt,align=flush left}}
+
+% \bloc{x}{y}{largeur}{style}{texte} : un paragraphe, coin haut gauche en (x,y)
+\newcommand\bloc[5]{\node[anchor=north west,text width=#3mm,font=#4] at (#1,#2) {#5};}
+
+% \bandeau{x}{y}{largeur}{titre} : bandeau de section 20 mm de haut
+\newcommand\bandeau[4]{%
+  \fill[bande] (#1,#2) rectangle ++(#3,20);%
+  \node[anchor=base west,text=white] at (#1+7,#2+14.8) {\T{43}{43}\bfseries #4};%
+}
+
+% \surimage[taille]{x}{y}{largeur}{texte} : étiquette sombre sur image
+\newcommand\surimage[5][30]{%
+  \fill[black,opacity=.68] (#2,#3) rectangle ++(#4,12.5);%
+  \node[anchor=base west,text=white] at (#2+3.2,#3+9.2) {\T{#1}{#1}\bfseries #5};%
+}
+
+% \gros{x}{ligne de base}{taille}{couleur}{chiffre}{largeur du texte}{ligne 1}{ligne 2}
+\newcommand\gros[8]{%
+  \node[anchor=base west] (num) at (#1,#2) {\T{#3}{#3}\bfseries\color{#4}#5\pc};%
+  \node[anchor=north west,text width=#6mm,font=\petit] at ($(num.base east)+(3.5,-15.5)$) {#7\\#8};%
+}
+
+% puces (triangle vectoriel TikZ centré sur la hauteur d'x)
+\newcommand\puce[1]{%
+  \par\hangindent=12mm\hangafter=1\noindent%
+  \makebox[12mm][l]{\tikz[baseline=-0.15ex]\fill[bande] (0,0.95ex) -- (5.5mm,0.42ex) -- (0,-0.12ex) -- cycle;}%
+  #1\par%
+}
+
+% \film{x}{y}{largeur}{hauteur}{zoom/gauche/haut}{image}{cercles : x/y/rayon,...}{couleur du second cercle, jaune si vide}
+\newcommand\film[8]{\begin{scope}[shift={(#1,#2)}]\clip (0,0) rectangle (#3,#4);
+  \edef\fenetre{#5}\foreach \z/\gx/\gy in \fenetre {\pgfmathsetmacro\W{#3*\z}
+    \node[anchor=north west] at ({-\W*\gx},{-\W*\gy}) {\includegraphics[width=\W mm]{#6}};
+    \edef\lieu{#7}\ifx\lieu\empty\else\edef\seconde{#8}\ifx\seconde\empty\def\seconde{cerclejaune}\fi
+      \foreach \ax/\ay/\rr [count=\nb] in \lieu {\ifnum\nb=1\colorlet{cercle}{cerclerouge}\else\colorlet{cercle}{\seconde}\fi
+      \anneau{({\W*(\ax-\gx)},{\W*(\ay-\gy)}) circle[radius={\W*\rr*1.14}]}}\fi}
+  \end{scope}\draw[line width=.35mm,black!65] (#1,#2) rectangle ++(#3,#4);}
+
+\definecolor{cerclerouge}{HTML}{E01414}\definecolor{cerclejaune}{HTML}{FFD60A}\definecolor{cerclebleu}{HTML}{1658D6}
+\providecommand\anneau[1]{\draw[white,line width=2.8mm] #1;\draw[cercle,line width=1.55mm] #1;}
+\newcommand\cadre[1]{\csname cadre#1\endcsname}
+\newcommand\IC[1]{[\N{#1Bas}, \N{#1Haut}]}
+\newcommand\lien{-{Stealth[length=5.5mm,width=5mm]}}

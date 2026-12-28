@@ -1,0 +1,272 @@
+% Affiche « Can V-JEPA 2 See a Hit Coming? », Samy Mancer et Isaac Kinane
+% Compiler avec XeLaTeX : xelatex poster.tex
+% La page est en A0 (841 x 1189 mm) ; imprimée en A1, elle est réduite à 70,7 %. Dans le code, 1 = 1 mm, x vers la droite, y vers le bas.
+% Nombres : nombres.tex. Couleurs et commandes : style.tex. Cadrages et cercles des images : cadres.tex.
+\documentclass{article}
+\input{style.tex}
+\input{nombres.tex}
+\input{cadres.tex}
+\graphicspath{{images/}{logos/}}
+\newcommand\tetes[2]{\foreach \k/\mot in {#2} {\node[anchor=base west] at (\k*128.83,#1) {\sous\mot};}}
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,shift={(current page.north west)}]
+
+%================================================================== en-tête (marges 26 mm)
+\node[anchor=base west] at (25,51) {\addfontfeature{LetterSpace=-1.5}\T{88}{88}\bfseries Can V-JEPA 2 See a Hit Coming?};
+% Bandeau Key Takeaway sur 1 ligne, souligné par un filet sarcelle
+\fill[bande] (26,69.5) rectangle ++(3.2,20);
+\node[anchor=base west] at (35,84) {\T{37.5}{37.5}An empirical study of collision prediction, fine-tuning, and failure modes in V-JEPA 2.};
+\node[anchor=base west] at (26,115) {\T{35}{38}\textbf{Samy Mancer},\hspace{3.5mm}\textbf{Isaac Kinane}\hspace{9mm}\color{gris}Master MVA, ENS Paris-Saclay};
+\node[anchor=east] (mva_logo) at (815,41) {\includegraphics[height=26mm]{mva.png}};
+\node[anchor=east] (ens_logo) at ($(mva_logo.west)+(-12,0)$) {\includegraphics[height=26mm]{ens_paris_saclay.png}};
+\node[anchor=east] (qr_code) at (815,93) {\qrcode[height=38mm]{https://isaac-kd.github.io/V-JEPA-2/}};
+\node[anchor=east,text width=122mm,align=flush right,font=\T{25}{31}] at ($(qr_code.west)+(-6,0)$) {\textbf{\color{bande}Watch the experiment videos}\\[1.5mm]{\color{gris}\T{22}{26}isaac-kd.github.io/V-JEPA-2/}};
+
+%================================================================== 1. tel que publié (x=26..408, w=382)
+\begin{scope}[shift={(26,142)}]
+\bandeau{0}{0}{382}{1.\ \ V-JEPA 2 ignores the hit}
+\bloc{0}{25}{382}{\corps}{\textbf{V-JEPA 2} (Meta) watches 1\,s of film and predicts the next second as vectors [1].}
+\def\quartcadre{1.8788/.1211/.1948}
+\def\placequart#1/#2/#3\fin#4{\pgfmathsetmacro{#4}{(#1-\quartgauche)*\quartzoom*99}}
+\def\hautquart#1/#2/#3\fin#4{\pgfmathsetmacro{#4}{(#2-\quarthaut)*\quartzoom*99}}
+\def\lirecadre#1/#2/#3\fin{\def\quartzoom{#1}\def\quartgauche{#2}\def\quarthaut{#3}}\expandafter\lirecadre\quartcadre\fin
+\foreach \n/\m in {debut/quartdebut,avant/quartavant,droit/quartdroit} {%
+  \expandafter\expandafter\expandafter\placequart\csname\m\endcsname\fin\xq%
+  \expandafter\expandafter\expandafter\hautquart\csname\m\endcsname\fin\yq%
+  \expandafter\xdef\csname x\n\endcsname{\xq}\expandafter\xdef\csname y\n\endcsname{\yq}}
+\foreach \x/\mot in {0/It sees,103/{True, ¼\,s later},206/V-JEPA 2} {\node[anchor=base west] at (\x,67.5) {\sous\mot};}
+\foreach \y/\pre/\v/\mot in {73/{}/quartvraies/A hit,144/libre_/libresvraies/No hit} {
+  \film{0}{\y}{99}{66}{\quartcadre}{quart/\pre vu.jpg}{}{}%
+  \film{103}{\y}{99}{66}{\quartcadre}{quart/\pre vrai.jpg}{\csname\v\endcsname}{}%
+  \film{206}{\y}{99}{66}{\quartcadre}{quart/\pre publie.jpg}{\csname\v\endcsname}{}%
+  \draw[vert,line width=1.8mm] (103,\y) rectangle ++(99,66);%
+  \surimage{53}{\y}{46}{\mot}
+  \begin{scope}[shift={(0,\y)}]\draw[white,line width=1.8mm,-{Stealth[length=6.2mm,width=6.2mm]}] ($(\xdebut,\ydebut)!-8mm!(\xavant,\yavant)$) -- ($(\xavant,\yavant)!10mm!(\xdebut,\ydebut)$);\end{scope}
+  \foreach \x in {103,206} {\begin{scope}[shift={(\x,\y)}]\draw[white,line width=1.2mm,dash pattern=on 3mm off 2.2mm] ($(\xdebut,\ydebut)!-8mm!(\xavant,\yavant)$) -- (\xdroit,\ydroit);\end{scope}}}
+\node[anchor=base west] at (311,94) {\chiffre\color{rouge}12\pc};
+\bloc{311}{99.5}{71}{\petit}{does not roll straight through}
+\node[anchor=base west] at (311,171) {\chiffre\color{bande}\N{QuartMemesScenes}\pc};
+\bloc{311}{176.5}{71}{\petit}{in the right place}
+\node[anchor=base west] at (0,222.5) {\petit\textbf{Circles:} true places $\cdot$ \textbf{Dashes:} unblocked path (\N{QuartFilms} films each).};
+\end{scope}
+
+%================================================================== 2. méthode (x=433..815, w=382)
+\begin{scope}[shift={(433,142)}]
+\bandeau{0}{0}{382}{2.\ \ We retrain it on hits}
+\begin{scope}[shift={(0,27)}]
+  \film{0}{0}{55}{38}{2.2766/.3860/.37}{face/vu.jpg}{}{}%
+  \film{0}{55}{55}{38}{2.2766/.3860/.37}{face/vraie_fin.jpg}{}{}%
+  \surimage[27]{0}{25.5}{55}{1\,s of film}\surimage[27]{0}{55}{55}{next one}
+  \tikzset{
+    frozenbox/.style={draw=black!55,dashed,line width=.75mm,fill=black!4,rounded corners=2mm,align=center,minimum height=38mm},
+    trainbox/.style={draw=bande,line width=1.25mm,fill=bande!11,rounded corners=2mm,align=center,minimum height=38mm},
+    decbox/.style={draw=black!55,dashed,line width=.75mm,fill=black!4,rounded corners=2mm,align=center,minimum height=42mm}
+  }
+  \node[frozenbox,minimum width=52mm] (e1) at (90,19) {\T{30}{33}\textbf{Encoder}\\[1.5mm]\T{23}{25}\color{gris}(frozen)};
+  \node[frozenbox,minimum width=52mm] (e2) at (90,74) {\T{30}{33}\textbf{Encoder}\\[1.5mm]\T{23}{25}\color{gris}(frozen)};
+  \node[trainbox,minimum width=60mm]  (p)  at (157,19) {\T{30}{33}\textbf{\color{bande}Predictor}\\[1.5mm]\T{23}{25}\color{bande}(retrained)};
+  % Grilles de patchs 4x4 (centrées en x=215)
+  \foreach \cy/\c in {19/bande,74/black} {%
+    \begin{scope}[shift={(215,\cy)}]%
+      \foreach \i in {-2,...,1} \foreach \j in {-2,...,1} {%
+        \pgfmathtruncatemacro\q{20+17*mod(3*\i+5*\j+40,5)}%
+        \fill[\c!\q] (\i*6.5,\j*6.5) rectangle ++(6.5,6.5);%
+        \draw[white,line width=.5mm] (\i*6.5,\j*6.5) rectangle ++(6.5,6.5);}%
+    \end{scope}}
+  % Flèches
+  \draw[line width=1.15mm,\lien] (56.5,19) -- (e1);
+  \draw[line width=1.15mm,\lien] (e1) -- (p);
+  \draw[line width=1.15mm,\lien] (p) -- (200.5,19);
+  \draw[line width=1.15mm,\lien] (56.5,74) -- (e2);
+  \draw[line width=1.15mm,\lien] (e2) -- (200.5,74);
+  \draw[line width=1.15mm,{Stealth[length=4.4mm,width=4.4mm]}-{Stealth[length=4.4mm,width=4.4mm]}] (215,34) -- (215,59);
+  \node[anchor=west] at (220.5,46.5) {\T{30}{34}\textbf{loss} $\mathcal{L}$};
+  % Étiquettes z_hat et z alignées verticalement sur le même axe x=231.5
+  \node[anchor=base west] at (231.5,12.5) {\T{36}{36}\color{bande}$\hat{z}$};
+  \node[anchor=base west] at (231.5,78) {\T{36}{36}$z$};
+  % Décodeur (hauteur 42 mm, sans contact avec les bords)
+  \node[decbox,minimum width=61mm] (d) at (283.5,19) {\T{30}{33}\textbf{Decoder}\\[1.5mm]\T{26}{30}U-Net};
+  \draw[line width=1.15mm,\lien] (229.5,19) -- (d);
+  \draw[line width=1.15mm,\lien] (d) -- (325.5,19);
+  \film{327}{0}{55}{38}{2.2766/.3860/.37}{face/notre.jpg}{}{}
+\end{scope}
+
+% Encadré Loss centré avec accolades vectorielles TikZ ancrées aux bornes exactes des termes
+\draw[bande,line width=.85mm,fill=bande!6,rounded corners=2mm] (0,131) rectangle ++(382,54);
+\begin{scope}[shift={(0,0)}]
+  \node[anchor=base west] (leq) at (58,151.5) {\T{40}{40}$\mathcal{L} = \tfrac{1}{2}$};
+  \node[anchor=base west] (t1)  at ($(leq.base east)+(4.5,0)$) {\T{40}{40}$\text{mean}\;\lvert\hat{z}-z\rvert$};
+  \node[anchor=north]     (s1)  at ($(t1.south)+(-15,1.8)$) {\T{25}{25}\color{gris}all patches};
+  \draw[decorate,decoration={brace,mirror,amplitude=3mm},line width=.65mm,black!60]
+    ($(t1.south west)+(0,12.2)$) -- ($(t1.south east)+(0,12.2)$)
+    node[midway,below=4mm,font=\T{25.5}{25.5}\color{gris}] {as in [1]};
+  \node[anchor=base west] (pl)  at ($(t1.base east)+(10,0)$) {\T{40}{40}$+\;\;{\color{bande}\tfrac{1}{2}}$};
+  \node[anchor=base west,text=bande] (t2) at ($(pl.base east)+(4.5,0)$) {\T{40}{40}$\text{mean}\;\lvert\hat{z}-z\rvert$};
+  \node[anchor=north,text=bande]     (s2) at ($(t2.south)+(-2,1.8)$) {\T{25}{25}\bfseries changing patches};
+  \draw[decorate,decoration={brace,mirror,amplitude=3mm},line width=.75mm,bande]
+    ($(t2.south west)+(-2,12.2)$) -- ($(t2.south east)+(2,12.2)$)
+    node[midway,below=4mm,font=\T{25.5}{25.5}\bfseries\color{bande}] {ours: where the balls move};
+\end{scope}
+
+\end{scope}
+
+%================================================================== 3. ça marche sur ce qu'on a montré (y=384..586)
+\begin{scope}[shift={(26,384)}]
+\bandeau{0}{0}{789}{3.\ \ Retrained, it places both balls in \N{BouleBoules}\pc{} of head-on hits}
+\foreach \x/\mot in {0/It sees,102/{True, 1\,s later},204/V-JEPA 2,354/{\color{bande}Retrained on hits}} {\node[anchor=base west] at (\x,34) {\sous\mot};}
+\foreach \y/\c/\mot/\p/\q in {40/choc/A hit/BoulePublie/BouleBoules,103/libre/No hit/LibrePublie/LibreBoules} {
+  \film{0}{\y}{98}{58.8}{\deuxcadre}{deux/\c_vu.jpg}{}{}%
+  \film{102}{\y}{98}{58.8}{\deuxcadre}{deux/\c_vrai.jpg}{\csname vraiesdeux\c\endcsname}{}%
+  \film{204}{\y}{98}{58.8}{\deuxcadre}{deux/\c_publie.jpg}{\csname vraiesdeux\c\endcsname}{}%
+  \film{354}{\y}{98}{58.8}{\deuxcadre}{deux/\c_notre.jpg}{\csname vraiesdeux\c\endcsname}{}%
+  \draw[vert,line width=1.8mm] (102,\y) rectangle ++(98,58.8);%
+  \draw[bande,line width=1.8mm] (354,\y) rectangle ++(98,58.8);\surimage{52}{\y}{46}{\mot}
+  \node[anchor=base west] at (307,\y+31) {\chiffre\N{\p}\pc};\node[anchor=base west] at (308,\y+44.5) {\petit in place};
+  \node[anchor=base west] at (458,\y+31) {\chiffre\color{bande}\N{\q}\pc};\node[anchor=base west] at (459,\y+44.5) {\petit in place};}
+\bloc{0}{167.5}{510}{\petit}{\textbf{In place:} both balls inside true circles in all 8 future frames.}
+\node[anchor=base west] at (0,187) {\petit Second seed: \textbf{\N{BouleBoulesSecond}\pc} \ $\cdot$ \ Angled hits (9–27°): \textbf{\N{TraversBoules}\pc}.};
+
+% Baselines (x=537 dans le scope = 563 sur la page, largeur 252 mm)
+\begin{scope}[shift={(537,0)}]
+\node[anchor=base west] at (0,34) {\sous Baselines\mdseries, \% in place (head-on)};
+\def\xaxe{153}
+\def\echb{0.88}
+% Ligne verticale plafond (77.5 %) continue
+\pgfmathsetmacro\xplaf{\xaxe+\V{BoulePlafond}*\echb}
+\draw[black!22,densely dashed,line width=.5mm] (\xplaf,40) -- (\xplaf,163);
+% Axe de base 0 % continu
+\draw[black!32,line width=.45mm] (\xaxe,40) -- (\xaxe,163);
+
+\newcommand\barrebase[5]{%
+  \node[anchor=base west] at (0,#1+50) {\T{28.5}{28.5}#2};%
+  \pgfmathsetmacro\q{\V{#3}*\echb}%
+  \ifdim\q pt>0.5pt%
+    \fill[#4] (\xaxe,#1+41.2) rectangle ++(\q,10.2);%
+    \node[anchor=base west] at (\xaxe+\q+3,#1+50.3) {\T{32}{32}\bfseries\color{#5}\N{#3}};%
+  \else%
+    \node[anchor=base west] at (\xaxe+3,#1+50.3) {\T{32}{32}\bfseries\color{#5}\N{#3}};%
+  \fi%
+}
+\newcommand\sousbarre[3]{\node[anchor=base west] at (4,#1) {\T{25.5}{29}\color{#2}#3};}
+\def\pas{13.0}
+\foreach \k/\mot/\n/\c/\e in {%
+  0/V-JEPA 2/BoulePublie/black!60/black!55,%
+  1/{VideoMAE [4], frozen enc.}/BouleMaeFige/black!62/black!62,%
+  2/{\color{bande}\bfseries Retrained on hits}/BouleBoules/bande/bande%
+} {\barrebase{\k*\pas}{\mot}{\n}{\c}{\e}}
+\sousbarre{2*\pas+60.8}{gris}{frozen enc. $\cdot$ \N{PredicteurPoids}\,M weights}
+\barrebase{2*\pas+23.8}{\color{bande}Same, with LoRA [5]}{BouleLora}{bande!55}{bande}
+\sousbarre{2*\pas+84.5}{gris}{\N{LoraMoins}$\times$ fewer: \N{LoraPoids}\,M weights}
+
+\barrebase{2*\pas+47.6}{\color{bande}V-JEPA 2, all retrained}{BouleTout}{bande!55}{bande}
+\barrebase{2*\pas+60.6}{VideoMAE, all retrained}{BouleMae}{black!38}{black!55}
+\sousbarre{2*\pas+121.3}{gris}{\N{ToutPoids}/\N{MaePoids}\,M weights}
+
+% Plafond du décodeur visuellement distinct (cadre pointillé + remplissage très clair)
+\node[anchor=base west] at (0,2*\pas+134.4) {\T{28.5}{28.5}\itshape True future, embedded};
+\pgfmathsetmacro\qplaf{\V{BoulePlafond}*\echb}
+\fill[black!10] (\xaxe,2*\pas+125.6) rectangle ++(\qplaf,10.2);
+\draw[black!55,densely dashed,line width=.65mm] (\xaxe,2*\pas+125.6) rectangle ++(\qplaf,10.2);
+\node[anchor=base west] at (\xaxe+\qplaf+3,2*\pas+134.7) {\T{32}{32}\bfseries\color{gris}\N{BoulePlafond}};
+\end{scope}
+\end{scope}
+
+%================================================================== 4. mais seulement ce qu'on a montré (y=604..902)
+\begin{scope}[shift={(26,604)}]
+\bandeau{0}{0}{789}{4.\ \ New colours and objects fool it; more varied films help}
+\tetes{34}{0/It sees,1/{True, 1\,s later},2/Retrained on hits,3/{\color{bande}Retrained with\dots}}
+\def\secondebleue{cerclebleu}\def\secondebloc{cerclejaune}
+\foreach \y/\c/\a/\b in {40/bleue/avant/couleurs,176/bloc/notre/blocs} {
+  \film{0}{\y}{123.5}{88}{\cadre{\c}}{\c/vu.jpg}{}{}%
+  \film{128.83}{\y}{123.5}{88}{\cadre{\c}}{\c/vraie_fin.jpg}{\csname vraies\c\endcsname}{\csname seconde\c\endcsname}%
+  \film{257.67}{\y}{123.5}{88}{\cadre{\c}}{\c/\a.jpg}{\csname vraies\c\endcsname}{\csname seconde\c\endcsname}%
+  \film{386.5}{\y}{123.5}{88}{\cadre{\c}}{\c/\b.jpg}{\csname vraies\c\endcsname}{\csname seconde\c\endcsname}%
+  \draw[vert,line width=1.8mm] (128.83,\y) rectangle ++(123.5,88);%
+  \draw[bande,line width=1.8mm] (386.5,\y) rectangle ++(123.5,88);}
+\surimage[29]{257.67}{115.5}{123.5}{red \& yellow only}
+\surimage[29]{257.67}{251.5}{123.5}{balls only}
+\surimage[29]{386.5}{115.5}{123.5}{random colours}
+\surimage[29]{386.5}{251.5}{123.5}{fixed blocks}
+
+\node[anchor=base west] at (0,142) {\corps\textbf{A blue ball}, unseen in hits};
+\bloc{0}{146.5}{250}{\petit}{True-place colour, 100 films, MLP (diff.: \N{BleueDiffusion}\pc{} blue).}
+\gros{257.67}{150}{49}{rouge}{\N{BleueBleue}}{82}{drawn blue}{(error: \N{BleueRouge}\pc{} red)}
+\gros{386.5}{150}{49}{bande}{\N{BleueBleueCouleurs}}{82}{drawn blue}{(error: \N{BleueRougeCouleurs}\pc{} red)}
+
+\node[anchor=base west] at (0,278) {\corps\textbf{A block}, unseen with hits};
+\bloc{0}{282.5}{248}{\petit}{\N{BlocFilms} films (success shown; ball often blurred).}
+\gros{257.67}{285.5}{49}{rouge}{\N{BlocTraversBoules}}{80}{go through}{(\N{BlocBoules}\pc{} in place)}
+\gros{386.5}{285.5}{49}{bande}{\N{BlocTraversBlocs}}{80}{go through}{(\N{BlocBlocs}\pc{} in place)}
+
+% Graphique 6 obstacles (x=537 dans le scope = 563 sur la page, largeur 252 mm)
+\begin{scope}[shift={(537,0)}]
+\node[anchor=base west] at (0,34) {\sous The ball does not go through};
+\bloc{0}{41.5}{252}{\petit}{Single obstacle (no yellow ball), \N{BlocFilms} films each; size \& colour matter [3].}
+% Barres : 100 % = 104 mm
+\def\echelle{1.04}
+\begin{scope}[shift={(0,220)}]
+\foreach \k/\im/\n in {0/rond-boule/PqNonRondBoule,1/petit-boule/PqNonPetitBoule,2/rond-bloc/PqNonRondBloc,3/petit-bloc/PqNonPetitBloc,4/grand-boule/PqNonGrandBoule,5/grand-bloc/PqNonGrandBloc} {
+  \pgfmathsetmacro\x{\k*42.4}\pgfmathsetmacro\q{\V{\n}*\echelle}
+  \fill[bande] (\x+6,0) rectangle ++(28,-\q);
+  \node[anchor=base] at (\x+20,-\q-3.8) {\T{37}{37}\bfseries\N{\n}};
+  \begin{scope}\clip (\x,2.5) rectangle ++(40,36);\node[anchor=north west] at (\x-1.5,1) {\includegraphics[width=43mm]{pourquoi/\im.jpg}};\end{scope}}
+\draw[line width=.65mm] (0,0) -- (252,0);
+\node[anchor=base west,inner xsep=0] (as) at (0,51) {\petit as in training};
+\node[anchor=base east,inner xsep=0] (new) at (252,51) {\petit bigger, new colour};
+\draw[line width=.95mm,\lien] ($(as.east |- 0,48)+(4,0)$) -- ($(new.west |- 0,48)-(4,0)$);
+\end{scope}
+\end{scope}
+\end{scope}
+
+%================================================================== 5. la vraie boîte (y=922..1124, w=510)
+\begin{scope}[shift={(26,922)}]
+\bandeau{0}{0}{510}{5.\ \ Real films: it expects what we showed}
+\node[anchor=base west] at (135,34) {\sous What it expects\mdseries, \% of \N{BoiteObjets} real objects hitting a box [2]};
+\foreach \y/\im/\c/\mot in {26/vrai/bande/pushes the box,87/arret/prune/sent back,148/travers/rouge/goes through} {
+  \begin{scope}\clip (0,\y) rectangle ++(123,56);\node[anchor=north west] at (0,\y-4.2) {\includegraphics[width=123mm]{reel/boite_\im.jpg}};\end{scope}
+  \draw[\c,line width=1.8mm] (0,\y) rectangle ++(123,56);
+  \node[anchor=south west,fill=\c,text=white,inner xsep=2.6mm,inner ysep=1.5mm] at (0,\y+56) {\legende\bfseries \mot};}
+\def\hbarre{16}
+\newcommand\barre[4][135]{%
+  \node[anchor=base west] at (#1,#2+11.5) {\T{30}{34}#3};%
+  \pgfmathsetmacro\a{\V{Pousse#4}*2.02}\pgfmathsetmacro\b{\V{Renvoye#4}*2.02}\pgfmathsetmacro\d{\V{Passe#4}*2.02}%
+  \fill[black!11] (308,#2) rectangle ++(202,\hbarre);%
+  \fill[bande] (308,#2) rectangle ++(\a,\hbarre);%
+  \fill[prune] (308+\a,#2) rectangle ++(\b,\hbarre);%
+  \fill[rouge] (308+\a+\b,#2) rectangle ++(\d,\hbarre);%
+  % Séparateurs blancs propres (uniquement entre segments visibles > 3 mm)
+  \ifdim\a pt>3pt\ifdim\b pt>3pt\draw[white,line width=.8mm] (308+\a,#2) -- ++(0,\hbarre);\fi\fi%
+  \ifdim\a pt>3pt\ifdim\b pt<3pt\ifdim\d pt>3pt\draw[white,line width=.8mm] (308+\a+\b,#2) -- ++(0,\hbarre);\fi\fi\fi%
+  \ifdim\b pt>3pt\ifdim\d pt>3pt\draw[white,line width=.8mm] (308+\a+\b,#2) -- ++(0,\hbarre);\fi\fi%
+  \pgfmathsetmacro\tot{\a+\b+\d}%
+  \ifdim\tot pt<199pt\draw[white,line width=.8mm] (308+\tot,#2) -- ++(0,\hbarre);\fi%
+  \foreach \w/\x/\n in {\a/308/Pousse,\b/308+\a/Renvoye,\d/308+\a+\b/Passe} {%
+    \ifdim\w pt>16pt\node[text=white] at ({\x+\w/2},#2+\hbarre/2) {\T{34}{34}\bfseries\N{\n#4}};\fi}%
+}
+\barre{39}{\textbf{True ending}}{Vrai}
+\barre{58.5}{V-JEPA 2}{Publie}
+% Regroupement visuel explicite des 3 modèles réentraînés (non cumulatifs)
+\node[anchor=base west] at (135,85.5) {\T{26}{26}\bfseries\color{bande}Retrained on:};
+\fill[bande!65] (135,90.5) rectangle ++(1.4,54.5);
+\barre[141]{90.5}{balls only}{Boules}
+\barre[141]{110}{balls + fixed blocks}{Blocs}
+\barre[141]{129.5}{balls + movable blocks}{Legers}
+\bloc{135}{153}{375}{\T{33}{41}}{\textbf{Both block types look alike;} only endings differ.}
+\bloc{135}{169.5}{375}{\petit}{\N{BoiteSuites} edited endings/film: closest to prediction (true films scored alike; grey: other; \N{BoiteRalenti}$\times$ slower).}
+\end{scope}
+
+%================================================================== 6. limites + QR vectoriel (x=563..815, y=922..1124)
+\begin{scope}[shift={(563,922)}]
+\bandeau{0}{0}{252}{6.\ \ Limits}
+\bloc{0}{26}{252}{\T{31}{39}}{%
+\puce{Hard to read the latent space: even the true embedded future only reaches \N{BoulePlafond}\pc{} in place.}\vspace{4.5mm}
+\puce{Grazing hits depend on camera height: high misses them; low invents some.}\vspace{4.5mm}
+\puce{Random colours: \N{BouleCouleurs}\pc{} head-on (vs \N{BouleBoules}\pc); \N{BleueCouleurs}\pc{} in place on a blue ball.}}
+\end{scope}
+
+%================================================================== références (marge basse ~24 mm)
+\draw[bande,line width=.8mm] (26,1139) -- (815,1139);
+\bloc{26}{1143.5}{789}{\refs}{\textbf{References.} [1] Assran et al., V-JEPA 2, arXiv:2506.09985, 2025. [2] Wu et al., Physics 101, BMVC 2016. [3] Kang et al., How far is video generation from world model: a physical law perspective, ICML 2025. [4] Tong et al., VideoMAE, NeurIPS 2022. [5] Hu et al., LoRA, ICLR 2022. [6] Li and He, Back to basics: let denoising generative models denoise, CVPR 2026.}
+
+\end{tikzpicture}
+\end{document}

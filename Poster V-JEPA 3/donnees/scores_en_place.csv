@@ -1,0 +1,48 @@
+﻿modèle;scène;cas;% en place, 8 images;bas (95 %);haut (95 %);ancienne règle : 4 dernières images;bas;haut
+V-JEPA 2 publié;choc de face;choc;0.0;0.0;0.0;0.25;0.0;0.75
+V-JEPA 2 publié;choc de face;sans choc;2.0;0.75;3.75;4.75;2.5;7.5
+réentraîné sans choc;choc de face;choc;0.0;0.0;0.0;0.0;0.0;0.0
+réentraîné sans choc;choc de face;sans choc;55.0;49.0;60.75;68.0;62.5;73.5
+prédicteur de zéro;choc de face;choc;0.25;0.0;0.75;0.75;0.0;1.75
+prédicteur de zéro;choc de face;sans choc;1.0;0.25;2.0;2.75;1.25;4.5
+notre modèle;choc de face;choc;58.75;52.75;64.5;64.0;58.0;69.75
+notre modèle;choc de face;sans choc;49.75;43.75;55.75;62.75;57.25;68.25
+notre modèle, second entraînement;choc de face;choc;55.5;49.5;61.5;61.0;55.0;67.0
+notre modèle, second entraînement;choc de face;sans choc;50.25;44.25;56.25;62.0;56.25;67.5
+notre modèle, puis blocs fixes;choc de face;choc;47.25;41.25;53.25;55.5;49.5;61.5
+notre modèle, puis blocs fixes;choc de face;sans choc;53.75;47.75;59.75;66.5;60.75;72.0
+notre modèle avec LoRA;choc de face;choc;49.25;43.25;55.0;56.0;50.0;61.75
+notre modèle avec LoRA;choc de face;sans choc;46.0;40.0;52.25;58.75;53.0;64.5
+notre modèle avec LoRA, second entraînement;choc de face;choc;46.25;40.25;52.5;53.5;47.25;59.75
+notre modèle avec LoRA, second entraînement;choc de face;sans choc;40.75;35.0;46.75;56.25;50.5;62.0
+VideoMAE tout réentraîné;choc de face;choc;73.0;67.5;78.25;73.0;67.5;78.25
+VideoMAE tout réentraîné;choc de face;sans choc;84.5;79.75;89.0;85.0;80.25;89.5
+VideoMAE, encodeur figé;choc de face;choc;52.0;45.5;58.5;52.0;45.5;58.5
+VideoMAE, encodeur figé;choc de face;sans choc;61.5;55.25;67.5;61.75;55.5;67.75
+V-JEPA 2 tout réentraîné;choc de face;choc;74.5;69.5;79.5;80.75;76.0;85.25
+V-JEPA 2 tout réentraîné;choc de face;sans choc;68.75;63.25;74.25;82.75;78.25;87.0
+notre modèle, couleurs au hasard;choc de face;choc;50.25;44.25;56.0;58.5;52.75;64.25
+notre modèle, couleurs au hasard;choc de face;sans choc;49.25;43.25;55.0;64.25;58.5;70.0
+notre modèle, couleurs au hasard, second entraînement;choc de face;choc;48.0;42.25;53.5;55.25;49.5;60.75
+notre modèle, couleurs au hasard, second entraînement;choc de face;sans choc;49.25;43.5;55.0;62.0;56.5;67.5
+notre modèle, sans notre terme de la loss;choc de face;choc;40.75;35.0;46.5;46.25;40.5;52.25
+notre modèle;choc de biais;choc;45.0;38.0;52.0;48.67;41.67;55.67
+VideoMAE tout réentraîné;choc de biais;choc;55.67;48.67;63.0;56.0;49.0;63.33
+V-JEPA 2 tout réentraîné;choc de biais;choc;60.0;53.33;66.67;63.33;56.67;70.0
+notre modèle;caméra au-dessus;choc;52.0;43.5;60.5;54.5;46.0;63.0
+notre modèle, second entraînement;caméra au-dessus;choc;53.5;45.0;62.0;57.5;49.49;65.5
+VideoMAE tout réentraîné;caméra au-dessus;choc;49.0;40.0;58.0;49.0;40.0;58.0
+V-JEPA 2 tout réentraîné;caméra au-dessus;choc;68.0;60.0;76.0;72.5;64.5;80.0
+notre modèle;boule bleue;choc;0.0;0.0;0.0;0.0;0.0;0.0
+notre modèle, couleurs au hasard;boule bleue;choc;22.0;16.0;28.0;38.0;31.0;45.0
+notre modèle, couleurs au hasard, second entraînement;boule bleue;choc;18.5;12.5;24.5;32.5;25.5;40.0
+VideoMAE tout réentraîné;boule bleue;choc;1.0;0.0;2.5;2.0;0.5;4.0
+V-JEPA 2 tout réentraîné;boule bleue;choc;0.0;0.0;0.0;0.0;0.0;0.0
+notre modèle;bloc;choc;0.0;0.0;0.0;0.0;0.0;0.0
+notre modèle, puis blocs fixes;bloc;choc;15.5;9.5;22.5;17.5;11.0;24.5
+notre modèle, puis blocs fixes, second entraînement;bloc;choc;14.0;8.5;20.5;15.5;9.5;22.5
+vraie suite, redessinée par le MLP;choc de face;choc;77.5;72.5;82.25;95.5;93.0;97.5
+vraie suite, redessinée par le MLP;choc de face;sans choc;75.75;70.5;80.75;93.25;90.25;96.0
+vraie suite, redessinée par le MLP;caméra au-dessus;choc;78.0;71.5;84.0;95.0;92.0;97.5
+vraie suite, redessinée par le MLP;choc de biais;choc;90.33;86.33;93.67;97.33;95.33;99.0
+vraie suite, redessinée par le MLP;bloc;choc;84.5;78.5;90.0;92.5;88.0;96.5
